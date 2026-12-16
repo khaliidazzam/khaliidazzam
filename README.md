@@ -44,4 +44,8 @@ I built the team section so visitors can see who worked on the project and what 
 
 ![A snake collecting contributions from my GitHub calendar over the past year](./snake.svg)
 
+![Daily developer quote with author and source](./quote.svg)
+
+![Programming joke of the day](./joke.svg)
+
 ![Thanks for stopping by!](./footer.svg)
