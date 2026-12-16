@@ -252,3 +252,42 @@ for i,(x,y) in enumerate(points):
     else:
         graph.append(f'<circle cx="{x}" cy="{y}" r="3" fill="#66e3c4"/>')
 Path("activity.svg").write_text("\n".join(graph+["</g></svg>",""]))
+
+# Oblique projection of the calendar. Draw back rows and distant weeks first.
+sky = card("3D contribution calendar over the past year", 400)
+sky.append(f'''<g font-family="Arial,sans-serif" fill="#f2f6ff">
+<text x="32" y="45" font-size="27" font-weight="bold">A year in contributions</text>
+<text x="866" y="44" text-anchor="end" font-size="21" fill="#9debdc">{sum(daily.values()):,} contributions</text>
+<text x="32" y="80" fill="#c2cee8" font-size="18">Each block is one day. Height shows activity.</text>''')
+peak = max(1,max(daily.values()))
+dx,dy = 726/len(weeks),118/len(weeks)
+def xy(col,row):
+    return (31+dx*col+15*row, 284-dy*col+10*row)
+def vertex(col,row,z=0):
+    x,y = xy(col,row)
+    return f"{x:.2f},{y-z:.2f}"
+for r in range(7):
+    for c in reversed(range(len(weeks))):
+        day = next((d for d in weeks[c]["contributionDays"] if d["weekday"]==r),None)
+        if not day:
+            continue
+        n = day["contributionCount"]
+        h = 4+94*n/peak
+        top,left,right = ("#395574","#263d5a","#1a304c")
+        if n:
+            top,left,right = ("#9df9df","#3ab8ab","#248589") if n<peak else ("#ffe3a8","#f1a85b","#ce724b")
+        a,b,e,f = [(c+u,r+v) for u,v in [(0,0),(.91,0),(.91,.91),(0,.91)]]
+        sky.append(f'<g><title>{day["date"]} · {n}</title>')
+        for color,face in [(left,[(a,h),(f,h),(f,0),(a,0)]),
+                           (right,[(f,h),(e,h),(e,0),(f,0)]),
+                           (top,[(a,h),(b,h),(e,h),(f,h)])]:
+            coords = " ".join(vertex(*pt,z) for pt,z in face)
+            sky.append(f'<polygon points="{coords}" fill="{color}"/>')
+        sky.append('</g>')
+for c in range(0,len(weeks)-2,9):
+    x,y = xy(c,7)
+    stamp = date.fromisoformat(weeks[c]["contributionDays"][0]["date"])
+    sky.append(f'<text x="{x:.1f}" y="{y+27:.1f}" fill="#c2cee8" font-size="17">{stamp:%b %Y}</text>')
+if any(daily.values()):
+    sky.append(f'<circle cx="626" cy="360" r="6" fill="#ffe3a8"/><text x="642" y="367" font-size="19" fill="#e7ecff">Peak · {peak:,} in one day</text>')
+Path("calendar-3d.svg").write_text("\n".join(sky+["</g></svg>",""]))
