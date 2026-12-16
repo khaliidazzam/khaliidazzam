@@ -6,7 +6,9 @@
 
 I build web interfaces with **HTML, CSS, and vanilla JavaScript**. At [InnovEgypt in Giza](https://www.linkedin.com/posts/kmmia92_innovegypt-creativagiza-innovation-activity-7168925497475682304-n8oF), my team and I developed a startup idea that experts from ITIDA and TIEC reviewed.
 
-[![LinkedIn](./linkedin.svg)](https://www.linkedin.com/in/khaliidazzam/) &nbsp; [![GitHub repositories](./github.svg)](https://github.com/khaliidazzam?tab=repositories)
+[![LinkedIn](./linkedin.svg)](https://www.linkedin.com/in/khaliidazzam/) &nbsp; [![GitHub repositories](./github.svg)](https://github.com/khaliidazzam?tab=repositories) &nbsp; [![Website](./website.svg)](https://example.com/) &nbsp; [![Email](./email.svg)](mailto:hello@example.com)
+
+[![Facebook](./facebook.svg)](https://www.facebook.com/) &nbsp; [![Instagram](./instagram.svg)](https://www.instagram.com/) &nbsp; [![X](./x.svg)](https://x.com/) &nbsp; [![Threads](./threads.svg)](https://www.threads.com/) &nbsp; [![Linktree](./linktree.svg)](https://linktr.ee/)
 
 ![CSS being typed as a golden sun rises over a mountain lake in the preview](./coding.gif)
 
