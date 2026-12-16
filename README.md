@@ -2,9 +2,13 @@
 
 # 👋 Hi, I’m Khalid Azzam
 
-💻 I build web interfaces with **HTML, CSS, and vanilla JavaScript**.
+I build web interfaces with **HTML, CSS, and vanilla JavaScript**. At [InnovEgypt in Giza](https://www.linkedin.com/posts/kmmia92_innovegypt-creativagiza-innovation-activity-7168925497475682304-n8oF), my team and I developed a startup idea that experts from ITIDA and TIEC reviewed.
 
-💡 At [InnovEgypt in Giza](https://www.linkedin.com/posts/kmmia92_innovegypt-creativagiza-innovation-activity-7168925497475682304-n8oF), my team and I developed a startup idea that experts from ITIDA and TIEC reviewed.
+[Connect on LinkedIn ↗](https://www.linkedin.com/in/khaliidazzam/) &nbsp; · &nbsp; [Browse my repositories →](https://github.com/khaliidazzam?tab=repositories)
+
+## 🧰 Tech stack
+
+[![HTML5, CSS3, JavaScript, Git and GitHub](https://skillicons.dev/icons?i=html,css,js,git,github&theme=dark)](https://github.com/khaliidazzam/CRUD)
 
 ## 🛍️ Featured project · Product Manager
 
@@ -12,8 +16,8 @@ Add products, edit prices, and search by name as you type. Your list stays in yo
 
 I built the team section so visitors can see who worked on the project and what each person did.
 
-[Try the live demo ↗](https://khaliidazzam.github.io/CRUD/) · [View the code](https://github.com/khaliidazzam/CRUD)
+**[Try the live demo ↗](https://khaliidazzam.github.io/CRUD/)** &nbsp; · &nbsp; [View the code](https://github.com/khaliidazzam/CRUD)
 
----
+## 📊 GitHub stats
 
-🤝 [Connect on LinkedIn](https://www.linkedin.com/in/khaliidazzam/) · [Browse my repositories](https://github.com/khaliidazzam?tab=repositories)
+[![Contributions and commits over the past year, current public repository count, and weekly activity](./stats.svg)](https://github.com/khaliidazzam#year-list-container)
