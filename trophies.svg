@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="214" viewBox="0 0 900 214">
+<title>Custom trophies for GitHub milestones</title>
+<defs><linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#101828"/><stop offset="1" stop-color="#20345a"/></linearGradient></defs>
+<rect width="900" height="214" rx="18" fill="url(#bg)"/>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<g transform="translate(112.5 28)" fill="#ffd190">
+    <path d="M-24 9H-39Q-39 37-13 37M24 9H39Q39 37 13 37" stroke="#ffd190" stroke-width="5" fill="none"/>
+    <path d="M-26 2H26Q25 44 5 49V59L18 65V69H-18V65L-5 59V49Q-25 44-26 2"/>
+    <path d="M0 2H26Q25 44 5 49H0" fill="#101828" opacity=".14"/>
+    <rect x="-29" y="0" width="58" height="5" rx="2"/>
+    <rect x="-22" y="73" width="44" height="5" rx="2"/>
+    <path d="M0 11L4 19L13 20L6 27L8 36L0 31L-8 36L-6 27L-13 20L-4 19Z" fill="#182841"/>
+    </g>
+    <text x="112.5" y="148" font-size="24" font-weight="bold" fill="#ffd190">Tenure</text>
+    <text x="112.5" y="181" font-size="20" fill="#edf4ff">4 years</text>
+<path d="M225.0 32v150" stroke="#445977"/>
+<g transform="translate(337.5 28)" fill="#66e3c4">
+    <path d="M-24 9H-39Q-39 37-13 37M24 9H39Q39 37 13 37" stroke="#66e3c4" stroke-width="5" fill="none"/>
+    <path d="M-26 2H26Q25 44 5 49V59L18 65V69H-18V65L-5 59V49Q-25 44-26 2"/>
+    <path d="M0 2H26Q25 44 5 49H0" fill="#101828" opacity=".14"/>
+    <rect x="-29" y="0" width="58" height="5" rx="2"/>
+    <rect x="-22" y="73" width="44" height="5" rx="2"/>
+    <path d="M0 11L4 19L13 20L6 27L8 36L0 31L-8 36L-6 27L-13 20L-4 19Z" fill="#182841"/>
+    </g>
+    <text x="337.5" y="148" font-size="24" font-weight="bold" fill="#66e3c4">Contributor</text>
+    <text x="337.5" y="181" font-size="20" fill="#edf4ff">20 contributions</text>
+<path d="M450.0 32v150" stroke="#445977"/>
+<g transform="translate(562.5 28)" fill="#b69aff">
+    <path d="M-24 9H-39Q-39 37-13 37M24 9H39Q39 37 13 37" stroke="#b69aff" stroke-width="5" fill="none"/>
+    <path d="M-26 2H26Q25 44 5 49V59L18 65V69H-18V65L-5 59V49Q-25 44-26 2"/>
+    <path d="M0 2H26Q25 44 5 49H0" fill="#101828" opacity=".14"/>
+    <rect x="-29" y="0" width="58" height="5" rx="2"/>
+    <rect x="-22" y="73" width="44" height="5" rx="2"/>
+    <path d="M0 11L4 19L13 20L6 27L8 36L0 31L-8 36L-6 27L-13 20L-4 19Z" fill="#182841"/>
+    </g>
+    <text x="562.5" y="148" font-size="24" font-weight="bold" fill="#b69aff">Languages</text>
+    <text x="562.5" y="181" font-size="20" fill="#edf4ff">3 languages</text>
+<path d="M675.0 32v150" stroke="#445977"/>
+<g transform="translate(787.5 28)" fill="#ff997d">
+    <path d="M-24 9H-39Q-39 37-13 37M24 9H39Q39 37 13 37" stroke="#ff997d" stroke-width="5" fill="none"/>
+    <path d="M-26 2H26Q25 44 5 49V59L18 65V69H-18V65L-5 59V49Q-25 44-26 2"/>
+    <path d="M0 2H26Q25 44 5 49H0" fill="#101828" opacity=".14"/>
+    <rect x="-29" y="0" width="58" height="5" rx="2"/>
+    <rect x="-22" y="73" width="44" height="5" rx="2"/>
+    <path d="M0 11L4 19L13 20L6 27L8 36L0 31L-8 36L-6 27L-13 20L-4 19Z" fill="#182841"/>
+    </g>
+    <text x="787.5" y="148" font-size="24" font-weight="bold" fill="#ff997d">Builder</text>
+    <text x="787.5" y="181" font-size="20" fill="#edf4ff">2 public repos</text>
+</g></svg>
