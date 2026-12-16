@@ -6,7 +6,9 @@
 
 I build web interfaces with **HTML, CSS, and vanilla JavaScript**. At [InnovEgypt in Giza](https://www.linkedin.com/posts/kmmia92_innovegypt-creativagiza-innovation-activity-7168925497475682304-n8oF), my team and I developed a startup idea that experts from ITIDA and TIEC reviewed.
 
-[Connect on LinkedIn ↗](https://www.linkedin.com/in/khaliidazzam/) &nbsp; · &nbsp; [Browse my repositories →](https://github.com/khaliidazzam?tab=repositories)
+[![LinkedIn](./linkedin.svg)](https://www.linkedin.com/in/khaliidazzam/) &nbsp; [![GitHub repositories](./github.svg)](https://github.com/khaliidazzam?tab=repositories)
+
+![CSS being typed as a golden sun rises over a mountain lake in the preview](./coding.gif)
 
 ## 🧰 Tech stack
 
