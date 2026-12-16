@@ -1,13 +1,19 @@
-# Hi, I’m Khalid Azzam 👋
+![Creating stuff on the internet.](./intro.svg)
 
-I build web interfaces with HTML, CSS, and vanilla JavaScript.
+# 👋 Hi, I’m Khalid Azzam
 
-## Featured project · Product Manager
+💻 I build web interfaces with **HTML, CSS, and vanilla JavaScript**.
 
-[Try the live demo](https://khaliidazzam.github.io/CRUD/) · [View the code](https://github.com/khaliidazzam/CRUD)
+💡 At [InnovEgypt in Giza](https://www.linkedin.com/posts/kmmia92_innovegypt-creativagiza-innovation-activity-7168925497475682304-n8oF), my team and I developed a startup idea that experts from ITIDA and TIEC reviewed.
 
-Product Manager lets you add products, edit prices, and search by name as you type. Your list stays in your browser between visits.
+## 🛍️ Featured project · Product Manager
 
-I built the team section, where each contributor has a card showing their role in the project.
+Add products, edit prices, and search by name as you type. Your list stays in your browser between visits.
 
-[Browse my repositories →](https://github.com/khaliidazzam?tab=repositories)
+I built the team section so visitors can see who worked on the project and what each person did.
+
+[Try the live demo ↗](https://khaliidazzam.github.io/CRUD/) · [View the code](https://github.com/khaliidazzam/CRUD)
+
+---
+
+🤝 [Connect on LinkedIn](https://www.linkedin.com/in/khaliidazzam/) · [Browse my repositories](https://github.com/khaliidazzam?tab=repositories)
