@@ -17,7 +17,7 @@ jobs:
         run: python3 .github/stats.py
       - name: Publish changed stats
         run: |
-          git add stats.svg languages.svg snake.svg
+          git add streak.svg stats.svg languages.svg snake.svg
           git diff --cached --quiet && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

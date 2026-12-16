@@ -6,8 +6,9 @@ query = """query {
   user(login:"khaliidazzam") {
     repositories(privacy: PUBLIC, ownerAffiliations: OWNER) { totalCount }
     contributionsCollection {
+      contributionYears
       totalCommitContributions
-      contributionCalendar { totalContributions weeks { contributionDays { weekday contributionCount } } }
+      contributionCalendar { totalContributions weeks { contributionDays { date weekday contributionCount } } }
     }
   }
 }"""
@@ -136,3 +137,62 @@ for i in range(8,-1,-1):
         snake.append('<g fill="#101828"><circle cx="3" cy="-3" r="1.6"/><circle cx="3" cy="3" r="1.6"/></g>')
     snake.append('</g>')
 Path("snake.svg").write_text("\n".join(snake+["</svg>",""]))
+
+from datetime import date, timedelta
+
+def streaks(days, today):
+    run = best = 0
+    last = None
+    best_end = None
+    for day in sorted(days):
+        run = run + 1 if last and day == last + timedelta(days=1) else 1
+        last = day
+        if run > best:
+            best, best_end = run, day
+    current = run if last and last >= today - timedelta(days=1) else 0
+    return current, last, best, best_end
+
+def span(length, end):
+    if not length:
+        return "No active streak"
+    start = end - timedelta(days=length-1)
+    finish = end.strftime("%b %d, %Y")
+    if length == 1:
+        return finish
+    return start.strftime("%b %d" if start.year == end.year else "%b %d, %Y") + " – " + finish
+
+today = max(date.fromisoformat(d["date"]) for w in weeks for d in w["contributionDays"])
+days = set()
+for year in collection["contributionYears"]:
+    history = """query($start: DateTime!, $end: DateTime!) {
+      user(login:"khaliidazzam") {
+        contributionsCollection(from:$start, to:$end) {
+          contributionCalendar { weeks { contributionDays { date contributionCount } } }
+        }
+      }
+    }"""
+    until = min(today,date(year,12,31))
+    if until.year != year:
+        continue
+    raw = subprocess.check_output(["gh","api","graphql","-f","query="+history,
+          "-f",f"start={year}-01-01T00:00:00Z","-f",f"end={until}T23:59:59Z"])
+    cal = json.loads(raw)["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+    days.update(date.fromisoformat(d["date"]) for w in cal["weeks"] for d in w["contributionDays"]
+                if d["contributionCount"] and date.fromisoformat(d["date"]) <= today)
+
+current, last, best, best_end = streaks(days,today)
+panel = card("GitHub contribution streaks",210)
+panel.append("""<g font-family="Arial,sans-serif" text-anchor="middle" fill="#edf4ff">
+<path d="M450 30V180" stroke="#465979"/>
+<g transform="translate(450 105)">
+<circle r="34" fill="#162441" stroke="#475b80" stroke-width="2"/>
+<path fill="#ff996a" d="M0-23C4-10 19-7 16 7A17 17 0 0 1-16 7Q-19 0-10-11L-9-2Q0-10 0-23Z"/>
+<path fill="#ffdc8d" d="M0-5Q13 9 5 16Q0 20-6 16Q-12 10 0-5Z"/>
+</g>""")
+for x,label,number,end,ink in [(225,"Current streak",current,last,"#66e3c4"),
+                               (675,"Longest streak",best,best_end,"#ffd190")]:
+    unit = "day" if number==1 else "days"
+    panel.append(f'<text x="{x}" y="49" font-size="25">{label}</text>')
+    panel.append(f'<text x="{x}" y="119" font-size="54" font-weight="bold" fill="{ink}">{number} {unit}</text>')
+    panel.append(f'<text x="{x}" y="168" font-size="22" fill="#c2cee8">{span(number,end)}</text>')
+Path("streak.svg").write_text("\n".join(panel+["</g></svg>",""]))
