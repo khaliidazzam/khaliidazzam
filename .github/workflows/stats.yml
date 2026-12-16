@@ -15,9 +15,13 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 .github/stats.py
+      - name: Refresh public activity and pinned repositories
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/recent.py
       - name: Publish changed stats
         run: |
-          git add quote.svg joke.svg calendar-3d.svg activity.svg trophies.svg streak.svg stats.svg languages.svg snake.svg
+          git add README.md pin-crud.svg pin-profile.svg quote.svg joke.svg calendar-3d.svg activity.svg trophies.svg streak.svg stats.svg languages.svg snake.svg
           git diff --cached --quiet && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
