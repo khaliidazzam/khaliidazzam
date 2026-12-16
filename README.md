@@ -20,6 +20,10 @@ I built the team section so visitors can see who worked on the project and what 
 
 **[Try the live demo ↗](https://khaliidazzam.github.io/CRUD/)** &nbsp; · &nbsp; [View the code](https://github.com/khaliidazzam/CRUD)
 
+## 🏆 GitHub trophies
+
+![Custom milestone trophies for years on GitHub, contributions, languages and original public repositories](./trophies.svg)
+
 ## 📊 GitHub stats
 
 [![Contributions and commits over the past year, current public repository count, and weekly activity](./stats.svg)](https://github.com/khaliidazzam#year-list-container)
@@ -27,6 +31,10 @@ I built the team section so visitors can see who worked on the project and what 
 ![Current and longest GitHub contribution streaks](./streak.svg)
 
 ![Most used languages by code size across my public repositories, excluding forks](./languages.svg)
+
+## 📈 Contribution activity
+
+![Daily GitHub contributions over the last 31 days](./activity.svg)
 
 ## 🐍 Contribution snake
 
