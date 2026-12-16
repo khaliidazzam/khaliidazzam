@@ -291,3 +291,62 @@ for c in range(0,len(weeks)-2,9):
 if any(daily.values()):
     sky.append(f'<circle cx="626" cy="360" r="6" fill="#ffe3a8"/><text x="642" y="367" font-size="19" fill="#e7ecff">Peak · {peak:,} in one day</text>')
 Path("calendar-3d.svg").write_text("\n".join(sky+["</g></svg>",""]))
+
+# Daily shuffled decks. Keep the same selection on reruns of the same day.
+import random
+
+# https://go-proverbs.github.io/ and https://peps.python.org/pep-0020/
+pike = "Rob Pike  ·  Go Proverbs"
+peters = "Tim Peters  ·  The Zen of Python"
+quotes = [
+    ("Clear is better than clever.", pike),
+    ("Make the zero value useful.", pike),
+    ("The bigger the interface, the weaker the abstraction.", pike),
+    ("Reflection is never clear.", pike),
+    ("Simple is better than complex.", peters),
+    ("Explicit is better than implicit.", peters),
+    ("Beautiful is better than ugly.", peters),
+    ("Flat is better than nested.", peters),
+]
+jokes = [
+    ("I gave my CSS a day off.", "It still showed up for work. It had a fixed position."),
+    ("I asked Git for a little space.", "It suggested a separate branch."),
+    ("My browser and I started a book club.", "We both have 47 tabs open and read none of them."),
+    ("I wrote a joke about asynchronous JavaScript.", "The punchline is still pending."),
+    ("Why did the developer bring a ladder?", "The bug was in the top-level component."),
+    ("I named my last bug “Final” to tempt fate.", "Today I met Final_v2."),
+    ("My code passed every test on the first try.", "Then I saved the file."),
+    ("I asked my rubber duck for a second opinion.", "It said I was repeating myself. It said I was repeating myself."),
+    ("I tried to tell a joke about a memory leak.", "I keep losing the thread."),
+    ("My button finally works on every screen size.", "Now I just have to find it."),
+    ("I built a website for a bakery.", "They rejected all the cookies."),
+]
+def draw_daily(items, name, day):
+    cycle, slot = divmod(day.toordinal(), len(items))
+    def shuffled(index):
+        deck = items.copy()
+        random.Random(f"{name}/{index}").shuffle(deck)
+        return deck
+    deck = shuffled(cycle)
+    if deck[0] == shuffled(cycle-1)[-1]:
+        deck[0], deck[1] = deck[1], deck[0]
+    return deck[slot]
+
+def daily_panel(name, label, color, icon, line, detail):
+    panel = card(escape(f"{label} — {line} {detail}"),166)
+    panel.append(f"""<g font-family="Arial,sans-serif">
+<g transform="translate(34 25)" fill="{color}">{icon}</g>
+<text x="76" y="45" fill="{color}" font-size="18" letter-spacing="2" font-weight="bold">{label.upper()}</text>
+<path d="M340 39H865" stroke="#405574"/>
+<text x="34" y="92" fill="#f2f6ff" font-size="29" font-weight="bold">{escape(line)}</text>
+<text x="34" y="133" fill="{color}" font-size="23">{escape(detail)}</text>
+</g></svg>""")
+    Path(name+".svg").write_text("\n".join(panel)+"\n")
+
+quote, author = draw_daily(quotes, "quotes", today)
+daily_panel("quote", "Developer quote", "#66e3c4",
+            '<path d="M0 22V12Q0 1 12 0V5Q6 6 6 12H12V22ZM17 22V12Q17 1 29 0V5Q23 6 23 12H29V22Z"/>',
+            f"“{quote}”", author)
+daily_panel("joke", "Programming joke", "#ffd190",
+            '<path d="M1 3L11 12L1 21M15 21H28" stroke="#ffd190" stroke-width="4" stroke-linecap="round" fill="none"/>',
+            *draw_daily(jokes, "jokes", today))
