@@ -36,6 +36,10 @@ I built the team section so visitors can see who worked on the project and what 
 
 ![Daily GitHub contributions over the last 31 days](./activity.svg)
 
+![3D contribution calendar for the past year. Taller blocks represent more contributions.](./calendar-3d.svg)
+
 ## 🐍 Contribution snake
 
 ![A snake collecting contributions from my GitHub calendar over the past year](./snake.svg)
+
+![Thanks for stopping by!](./footer.svg)
