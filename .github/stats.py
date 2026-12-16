@@ -4,6 +4,8 @@ from pathlib import Path
 
 query = """query {
   user(login:"khaliidazzam") {
+    createdAt
+    originals: repositories(privacy: PUBLIC, ownerAffiliations: OWNER, isFork: false) { totalCount }
     repositories(privacy: PUBLIC, ownerAffiliations: OWNER) { totalCount }
     contributionsCollection {
       contributionYears
@@ -162,7 +164,7 @@ def span(length, end):
     return start.strftime("%b %d" if start.year == end.year else "%b %d, %Y") + " – " + finish
 
 today = max(date.fromisoformat(d["date"]) for w in weeks for d in w["contributionDays"])
-days = set()
+history_counts = {}
 for year in collection["contributionYears"]:
     history = """query($start: DateTime!, $end: DateTime!) {
       user(login:"khaliidazzam") {
@@ -177,10 +179,11 @@ for year in collection["contributionYears"]:
     raw = subprocess.check_output(["gh","api","graphql","-f","query="+history,
           "-f",f"start={year}-01-01T00:00:00Z","-f",f"end={until}T23:59:59Z"])
     cal = json.loads(raw)["data"]["user"]["contributionsCollection"]["contributionCalendar"]
-    days.update(date.fromisoformat(d["date"]) for w in cal["weeks"] for d in w["contributionDays"]
+    history_counts.update((date.fromisoformat(d["date"]), d["contributionCount"]) for w in cal["weeks"] for d in w["contributionDays"]
                 if d["contributionCount"] and date.fromisoformat(d["date"]) <= today)
 
-current, last, best, best_end = streaks(days,today)
+lifetime = sum(history_counts.values())
+current, last, best, best_end = streaks(history_counts,today)
 panel = card("GitHub contribution streaks",210)
 panel.append("""<g font-family="Arial,sans-serif" text-anchor="middle" fill="#edf4ff">
 <path d="M450 30V180" stroke="#465979"/>
@@ -196,3 +199,56 @@ for x,label,number,end,ink in [(225,"Current streak",current,last,"#66e3c4"),
     panel.append(f'<text x="{x}" y="119" font-size="54" font-weight="bold" fill="{ink}">{number} {unit}</text>')
     panel.append(f'<text x="{x}" y="168" font-size="22" fill="#c2cee8">{span(number,end)}</text>')
 Path("streak.svg").write_text("\n".join(panel+["</g></svg>",""]))
+
+# Profile trophies reflect public milestones, separate from GitHub's own badges.
+joined = date.fromisoformat(user["createdAt"][:10])
+years = today.year - joined.year - ((today.month,today.day)<(joined.month,joined.day))
+awards = [
+    ("Tenure", years, "year", "#ffd190"),
+    ("Contributor", lifetime, "contribution", "#66e3c4"),
+    ("Languages", len(totals), "language", "#b69aff"),
+    ("Builder", user["originals"]["totalCount"], "public repo", "#ff997d"),
+]
+cups = card("Custom trophies for GitHub milestones",214)
+cups.append('<g font-family="Arial,sans-serif" text-anchor="middle">')
+for i,(label,n,unit,color) in enumerate(awards):
+    x = 112.5+225*i
+    if i:
+        cups.append(f'<path d="M{x-112.5} 32v150" stroke="#445977"/>')
+    cups.append(f'''<g transform="translate({x} 28)" fill="{color}">
+    <path d="M-24 9H-39Q-39 37-13 37M24 9H39Q39 37 13 37" stroke="{color}" stroke-width="5" fill="none"/>
+    <path d="M-26 2H26Q25 44 5 49V59L18 65V69H-18V65L-5 59V49Q-25 44-26 2"/>
+    <path d="M0 2H26Q25 44 5 49H0" fill="#101828" opacity=".14"/>
+    <rect x="-29" y="0" width="58" height="5" rx="2"/>
+    <rect x="-22" y="73" width="44" height="5" rx="2"/>
+    <path d="M0 11L4 19L13 20L6 27L8 36L0 31L-8 36L-6 27L-13 20L-4 19Z" fill="#182841"/>
+    </g>
+    <text x="{x}" y="148" font-size="24" font-weight="bold" fill="{color}">{label}</text>
+    <text x="{x}" y="181" font-size="20" fill="#edf4ff">{n:,} {unit}{"" if n==1 else "s"}</text>''')
+Path("trophies.svg").write_text("\n".join(cups+["</g></svg>",""]))
+
+# Daily counts use the same calendar as the annual activity strip.
+daily = {date.fromisoformat(d["date"]):d["contributionCount"]
+         for w in weeks for d in w["contributionDays"]}
+dates = [today-timedelta(days=i) for i in range(30,-1,-1)]
+values = [daily[d] for d in dates]
+tick = max(1,(max(values)+3)//4)
+graph = card("Daily contributions over the last 31 days",320)
+graph.append('''<defs><linearGradient id="area" x2="0" y2="1"><stop stop-color="#66e3c4" stop-opacity=".45"/><stop offset="1" stop-color="#66e3c4" stop-opacity=".04"/></linearGradient></defs>
+<g font-family="Arial,sans-serif" fill="#c2cee8" font-size="19">
+<text x="32" y="47" font-weight="bold" font-size="27" fill="#f2f6ff">Daily contributions</text>''')
+graph.append(f'<text x="866" y="47" text-anchor="end" fill="#66e3c4" font-size="22">{sum(values):,} in the last 31 days</text>')
+for i in range(5):
+    y = 260-43*i
+    graph.append(f'<path d="M63 {y}H843" stroke="#405473" stroke-dasharray="4 5"/><text x="47" y="{y+6}" text-anchor="end">{tick*i}</text>')
+points = [(63+i*26,260-43*v/tick) for i,v in enumerate(values)]
+line = ' '.join(f'{x},{y:.2f}' for x,y in points)
+graph.append(f'<polygon points="63,260 {line} 843,260" fill="url(#area)"/><polyline points="{line}" stroke="#66e3c4" stroke-width="3.5" stroke-linejoin="round" fill="none"/>')
+for i,(x,y) in enumerate(points):
+    if i%5==0:
+        graph.append(f'<text x="{x}" y="295" text-anchor="middle">{dates[i]:%b %d}</text>')
+    if values[i]:
+        graph.append(f'<circle cx="{x}" cy="{y}" r="6" fill="#ffd190" stroke="#15243c" stroke-width="2"><title>{dates[i]} · {values[i]}</title></circle>')
+    else:
+        graph.append(f'<circle cx="{x}" cy="{y}" r="3" fill="#66e3c4"/>')
+Path("activity.svg").write_text("\n".join(graph+["</g></svg>",""]))
