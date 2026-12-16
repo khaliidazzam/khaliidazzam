@@ -4,7 +4,7 @@
 <rect width="900" height="400" rx="18" fill="url(#bg)"/>
 <g font-family="Arial,sans-serif" fill="#f2f6ff">
 <text x="32" y="45" font-size="27" font-weight="bold">A year in contributions</text>
-<text x="866" y="44" text-anchor="end" font-size="21" fill="#9debdc">24 contributions</text>
+<text x="866" y="44" text-anchor="end" font-size="21" fill="#9debdc">26 contributions</text>
 <text x="32" y="80" fill="#c2cee8" font-size="18">Each block is one day. Height shows activity.</text>
 <g><title>2026-12-13 · 0</title>
 <polygon points="743.30,164.23 756.95,173.33 756.95,177.33 743.30,168.23" fill="#263d5a"/>
@@ -37,9 +37,9 @@
 <polygon points="674.81,175.36 687.28,173.33 700.93,182.43 688.46,184.46" fill="#395574"/>
 </g>
 <g><title>2026-11-01 · 1</title>
-<polygon points="661.11,171.32 674.76,180.42 674.76,190.68 661.11,181.58" fill="#3ab8ab"/>
-<polygon points="674.76,180.42 687.23,178.39 687.23,188.66 674.76,190.68" fill="#248589"/>
-<polygon points="661.11,171.32 673.58,169.29 687.23,178.39 674.76,180.42" fill="#9df9df"/>
+<polygon points="661.11,172.06 674.76,181.16 674.76,190.68 661.11,181.58" fill="#3ab8ab"/>
+<polygon points="674.76,181.16 687.23,179.13 687.23,188.66 674.76,190.68" fill="#248589"/>
+<polygon points="661.11,172.06 673.58,170.03 687.23,179.13 674.76,181.16" fill="#9df9df"/>
 </g>
 <g><title>2026-10-25 · 0</title>
 <polygon points="647.42,179.81 661.07,188.91 661.07,192.91 647.42,183.81" fill="#263d5a"/>
@@ -801,7 +801,7 @@
 <polygon points="74.65,309.10 87.12,307.07 87.12,311.07 74.65,313.10" fill="#1a304c"/>
 <polygon points="61.00,300.00 73.47,297.97 87.12,307.07 74.65,309.10" fill="#395574"/>
 </g>
-<g><title>2026-12-16 · 15</title>
+<g><title>2026-12-16 · 17</title>
 <polygon points="788.30,100.23 801.95,109.33 801.95,207.33 788.30,198.23" fill="#f1a85b"/>
 <polygon points="801.95,109.33 814.42,107.30 814.42,205.30 801.95,207.33" fill="#ce724b"/>
 <polygon points="788.30,100.23 800.77,98.20 814.42,107.30 801.95,109.33" fill="#ffe3a8"/>
@@ -822,9 +822,9 @@
 <polygon points="747.21,200.91 759.67,198.88 773.32,207.98 760.86,210.01" fill="#395574"/>
 </g>
 <g><title>2026-11-18 · 8</title>
-<polygon points="733.51,153.00 747.16,162.10 747.16,216.23 733.51,207.13" fill="#3ab8ab"/>
-<polygon points="747.16,162.10 759.62,160.07 759.62,214.21 747.16,216.23" fill="#248589"/>
-<polygon points="733.51,153.00 745.97,150.97 759.62,160.07 747.16,162.10" fill="#9df9df"/>
+<polygon points="733.51,158.90 747.16,168.00 747.16,216.23 733.51,207.13" fill="#3ab8ab"/>
+<polygon points="747.16,168.00 759.62,165.97 759.62,214.21 747.16,216.23" fill="#248589"/>
+<polygon points="733.51,158.90 745.97,156.87 759.62,165.97 747.16,168.00" fill="#9df9df"/>
 </g>
 <g><title>2026-11-11 · 0</title>
 <polygon points="719.81,205.36 733.46,214.46 733.46,218.46 719.81,209.36" fill="#263d5a"/>
@@ -1852,5 +1852,5 @@
 <text x="505.8" y="320.9" fill="#c2cee8" font-size="17">Jun 2026</text>
 <text x="629.1" y="300.8" fill="#c2cee8" font-size="17">Aug 2026</text>
 <text x="752.4" y="280.8" fill="#c2cee8" font-size="17">Oct 2026</text>
-<circle cx="626" cy="360" r="6" fill="#ffe3a8"/><text x="642" y="367" font-size="19" fill="#e7ecff">Peak · 15 in one day</text>
+<circle cx="626" cy="360" r="6" fill="#ffe3a8"/><text x="642" y="367" font-size="19" fill="#e7ecff">Peak · 17 in one day</text>
 </g></svg>

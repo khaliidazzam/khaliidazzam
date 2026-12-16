@@ -5,17 +5,17 @@
 <defs><linearGradient id="area" x2="0" y2="1"><stop stop-color="#66e3c4" stop-opacity=".45"/><stop offset="1" stop-color="#66e3c4" stop-opacity=".04"/></linearGradient></defs>
 <g font-family="Arial,sans-serif" fill="#c2cee8" font-size="19">
 <text x="32" y="47" font-weight="bold" font-size="27" fill="#f2f6ff">Daily contributions</text>
-<text x="866" y="47" text-anchor="end" fill="#66e3c4" font-size="22">23 in the last 31 days</text>
+<text x="866" y="47" text-anchor="end" fill="#66e3c4" font-size="22">25 in the last 31 days</text>
 <path d="M63 260H843" stroke="#405473" stroke-dasharray="4 5"/><text x="47" y="266" text-anchor="end">0</text>
-<path d="M63 217H843" stroke="#405473" stroke-dasharray="4 5"/><text x="47" y="223" text-anchor="end">4</text>
-<path d="M63 174H843" stroke="#405473" stroke-dasharray="4 5"/><text x="47" y="180" text-anchor="end">8</text>
-<path d="M63 131H843" stroke="#405473" stroke-dasharray="4 5"/><text x="47" y="137" text-anchor="end">12</text>
-<path d="M63 88H843" stroke="#405473" stroke-dasharray="4 5"/><text x="47" y="94" text-anchor="end">16</text>
-<polygon points="63,260 63,260.00 89,260.00 115,174.00 141,260.00 167,260.00 193,260.00 219,260.00 245,260.00 271,260.00 297,260.00 323,260.00 349,260.00 375,260.00 401,260.00 427,260.00 453,260.00 479,260.00 505,260.00 531,260.00 557,260.00 583,260.00 609,260.00 635,260.00 661,260.00 687,260.00 713,260.00 739,260.00 765,260.00 791,260.00 817,260.00 843,98.75 843,260" fill="url(#area)"/><polyline points="63,260.00 89,260.00 115,174.00 141,260.00 167,260.00 193,260.00 219,260.00 245,260.00 271,260.00 297,260.00 323,260.00 349,260.00 375,260.00 401,260.00 427,260.00 453,260.00 479,260.00 505,260.00 531,260.00 557,260.00 583,260.00 609,260.00 635,260.00 661,260.00 687,260.00 713,260.00 739,260.00 765,260.00 791,260.00 817,260.00 843,98.75" stroke="#66e3c4" stroke-width="3.5" stroke-linejoin="round" fill="none"/>
+<path d="M63 217H843" stroke="#405473" stroke-dasharray="4 5"/><text x="47" y="223" text-anchor="end">5</text>
+<path d="M63 174H843" stroke="#405473" stroke-dasharray="4 5"/><text x="47" y="180" text-anchor="end">10</text>
+<path d="M63 131H843" stroke="#405473" stroke-dasharray="4 5"/><text x="47" y="137" text-anchor="end">15</text>
+<path d="M63 88H843" stroke="#405473" stroke-dasharray="4 5"/><text x="47" y="94" text-anchor="end">20</text>
+<polygon points="63,260 63,260.00 89,260.00 115,191.20 141,260.00 167,260.00 193,260.00 219,260.00 245,260.00 271,260.00 297,260.00 323,260.00 349,260.00 375,260.00 401,260.00 427,260.00 453,260.00 479,260.00 505,260.00 531,260.00 557,260.00 583,260.00 609,260.00 635,260.00 661,260.00 687,260.00 713,260.00 739,260.00 765,260.00 791,260.00 817,260.00 843,113.80 843,260" fill="url(#area)"/><polyline points="63,260.00 89,260.00 115,191.20 141,260.00 167,260.00 193,260.00 219,260.00 245,260.00 271,260.00 297,260.00 323,260.00 349,260.00 375,260.00 401,260.00 427,260.00 453,260.00 479,260.00 505,260.00 531,260.00 557,260.00 583,260.00 609,260.00 635,260.00 661,260.00 687,260.00 713,260.00 739,260.00 765,260.00 791,260.00 817,260.00 843,113.80" stroke="#66e3c4" stroke-width="3.5" stroke-linejoin="round" fill="none"/>
 <text x="63" y="295" text-anchor="middle">Nov 16</text>
 <circle cx="63" cy="260.0" r="3" fill="#66e3c4"/>
 <circle cx="89" cy="260.0" r="3" fill="#66e3c4"/>
-<circle cx="115" cy="174.0" r="6" fill="#ffd190" stroke="#15243c" stroke-width="2"><title>2026-11-18 · 8</title></circle>
+<circle cx="115" cy="191.2" r="6" fill="#ffd190" stroke="#15243c" stroke-width="2"><title>2026-11-18 · 8</title></circle>
 <circle cx="141" cy="260.0" r="3" fill="#66e3c4"/>
 <circle cx="167" cy="260.0" r="3" fill="#66e3c4"/>
 <text x="193" y="295" text-anchor="middle">Nov 21</text>
@@ -49,5 +49,5 @@
 <circle cx="791" cy="260.0" r="3" fill="#66e3c4"/>
 <circle cx="817" cy="260.0" r="3" fill="#66e3c4"/>
 <text x="843" y="295" text-anchor="middle">Dec 16</text>
-<circle cx="843" cy="98.75" r="6" fill="#ffd190" stroke="#15243c" stroke-width="2"><title>2026-12-16 · 15</title></circle>
+<circle cx="843" cy="113.80000000000001" r="6" fill="#ffd190" stroke="#15243c" stroke-width="2"><title>2026-12-16 · 17</title></circle>
 </g></svg>
