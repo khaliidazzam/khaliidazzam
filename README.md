@@ -2,6 +2,8 @@
 
 # 👋 Hi, I’m Khalid Azzam
 
+![Profile views](https://komarev.com/ghpvc/?username=khaliidazzam&label=Profile+views&color=237e78&style=flat)
+
 I build web interfaces with **HTML, CSS, and vanilla JavaScript**. At [InnovEgypt in Giza](https://www.linkedin.com/posts/kmmia92_innovegypt-creativagiza-innovation-activity-7168925497475682304-n8oF), my team and I developed a startup idea that experts from ITIDA and TIEC reviewed.
 
 [Connect on LinkedIn ↗](https://www.linkedin.com/in/khaliidazzam/) &nbsp; · &nbsp; [Browse my repositories →](https://github.com/khaliidazzam?tab=repositories)
@@ -21,6 +23,8 @@ I built the team section so visitors can see who worked on the project and what 
 ## 📊 GitHub stats
 
 [![Contributions and commits over the past year, current public repository count, and weekly activity](./stats.svg)](https://github.com/khaliidazzam#year-list-container)
+
+![Current and longest GitHub contribution streaks](./streak.svg)
 
 ![Most used languages by code size across my public repositories, excluding forks](./languages.svg)
 
