@@ -1,10 +1,20 @@
-![Creating stuff on the internet.](./intro.svg)
+<p align="center">
+  <img src="./intro.svg" alt="Creating stuff on the internet." width="100%">
+</p>
 
-# 👋 Hi, I’m Khalid Azzam
+<h1 align="center">👋 Hi, I’m Khalid Azzam</h1>
 
-![Profile views](https://komarev.com/ghpvc/?username=khaliidazzam&label=Profile+views&color=237e78&style=flat)
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=khaliidazzam&amp;label=Profile+views&amp;color=237e78&amp;style=flat" alt="Profile views">
+</p>
 
-I build web interfaces with **HTML, CSS, and vanilla JavaScript**. At [InnovEgypt in Giza](https://www.linkedin.com/posts/kmmia92_innovegypt-creativagiza-innovation-activity-7168925497475682304-n8oF), my team and I developed a startup idea that experts from ITIDA and TIEC reviewed.
+<p align="center">
+  I build web interfaces with <strong>HTML, CSS, and vanilla JavaScript</strong>.
+</p>
+
+<p align="center">
+  At <a href="https://www.linkedin.com/posts/kmmia92_innovegypt-creativagiza-innovation-activity-7168925497475682304-n8oF">InnovEgypt in Giza</a>, my team and I developed a startup idea that experts from ITIDA and TIEC reviewed.
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/khaliidazzam/"><img src="./linkedin.svg" alt="LinkedIn"></a>
@@ -28,26 +38,38 @@ I build web interfaces with **HTML, CSS, and vanilla JavaScript**. At [InnovEgyp
   <a href="https://dribbble.com/"><img src="./dribbble.svg" alt="Dribbble"></a>
 </p>
 
-![CSS being typed as a golden sun rises over a mountain lake in the preview](./coding.gif)
+<p align="center">
+  <img src="./coding.gif" alt="CSS being typed as a golden sun rises over a mountain lake in the preview" width="100%">
+</p>
 
-## 🧰 Tech stack
+<h2 align="center">🧰 Tech stack</h2>
 
-[![HTML5, CSS3, JavaScript, Git and GitHub](https://skillicons.dev/icons?i=html,css,js,git,github&theme=dark)](https://github.com/khaliidazzam/CRUD)
+<p align="center">
+  <a href="https://github.com/khaliidazzam/CRUD"><img src="https://skillicons.dev/icons?i=html,css,js,git,github&amp;theme=dark" alt="HTML5, CSS3, JavaScript, Git and GitHub" width="273"></a>
+</p>
 
-## 🛍️ Featured project · Product Manager
+<h2 align="center">🛍️ Featured project · Product Manager</h2>
 
-Add products, edit prices, and search by name as you type. Your list stays in your browser between visits.
+<p align="center">
+  Add products, edit prices, and search by name as you type.<br>Your list stays in your browser between visits.
+</p>
 
-I built the team section so visitors can see who worked on the project and what each person did.
+<p align="center">
+  I built the team section so visitors can see who worked on the project and what each person did.
+</p>
 
-**[Try the live demo ↗](https://khaliidazzam.github.io/CRUD/)** &nbsp; · &nbsp; [View the code](https://github.com/khaliidazzam/CRUD)
+<p align="center">
+  <strong><a href="https://khaliidazzam.github.io/CRUD/">Try the live demo ↗</a></strong> &nbsp; · &nbsp; <a href="https://github.com/khaliidazzam/CRUD">View the code</a>
+</p>
 
-## 📌 Pinned repositories
+<h2 align="center">📌 Pinned repositories</h2>
 
-<a href="https://github.com/khaliidazzam/CRUD"><img width="49%" src="./pin-crud.svg" alt="CRUD · Product Manager"></a>
-<a href="https://github.com/khaliidazzam/khaliidazzam"><img width="49%" src="./pin-profile.svg" alt="Khalid’s profile and GitHub Actions"></a>
+<p align="center">
+  <a href="https://github.com/khaliidazzam/CRUD"><img width="49%" src="./pin-crud.svg" alt="CRUD · Product Manager"></a>
+  <a href="https://github.com/khaliidazzam/khaliidazzam"><img width="49%" src="./pin-profile.svg" alt="Khalid’s profile and GitHub Actions"></a>
+</p>
 
-## 🕒 Recent GitHub activity
+<h2 align="center">🕒 Recent GitHub activity</h2>
 
 <!-- recent:start -->
 - Dec 16, 2026 · [khaliidazzam · Add pinned repository cards and recent public GitHub activity (+15 more)](https://github.com/khaliidazzam/khaliidazzam/commit/c09b6917996f3654e171a709e4e3371d56f04889)
@@ -57,30 +79,52 @@ I built the team section so visitors can see who worked on the project and what 
 - Nov 17, 2026 · [Starred DareDev256/fcp-mcp-server](https://github.com/DareDev256/fcp-mcp-server)
 <!-- recent:end -->
 
-## 🏆 GitHub trophies
+<h2 align="center">🏆 GitHub trophies</h2>
 
-![Custom milestone trophies for years on GitHub, contributions, languages and original public repositories](./trophies.svg)
+<p align="center">
+  <img src="./trophies.svg" alt="Custom milestone trophies for years on GitHub, contributions, languages and original public repositories" width="100%">
+</p>
 
-## 📊 GitHub stats
+<h2 align="center">📊 GitHub stats</h2>
 
-[![Contributions and commits over the past year, current public repository count, and weekly activity](./stats.svg)](https://github.com/khaliidazzam#year-list-container)
+<p align="center">
+  <a href="https://github.com/khaliidazzam#year-list-container"><img src="./stats.svg" alt="Contributions and commits over the past year, current public repository count, and weekly activity" width="100%"></a>
+</p>
 
-![Current and longest GitHub contribution streaks](./streak.svg)
+<p align="center">
+  <img src="./streak.svg" alt="Current and longest GitHub contribution streaks" width="100%">
+</p>
 
-![Most used languages by code size across my public repositories, excluding forks](./languages.svg)
+<p align="center">
+  <img src="./languages.svg" alt="Most used languages by code size across my public repositories, excluding forks" width="100%">
+</p>
 
-## 📈 Contribution activity
+<h2 align="center">📈 Contribution activity</h2>
 
-![Daily GitHub contributions over the last 31 days](./activity.svg)
+<p align="center">
+  <img src="./activity.svg" alt="Daily GitHub contributions over the last 31 days" width="100%">
+</p>
 
-![3D contribution calendar for the past year. Taller blocks represent more contributions.](./calendar-3d.svg)
+<p align="center">
+  <img src="./calendar-3d.svg" alt="3D contribution calendar for the past year. Taller blocks represent more contributions." width="100%">
+</p>
 
-## 🐍 Contribution snake
+<h2 align="center">🐍 Contribution snake</h2>
 
-![A snake collecting contributions from my GitHub calendar over the past year](./snake.svg)
+<p align="center">
+  <img src="./snake.svg" alt="A snake collecting contributions from my GitHub calendar over the past year" width="100%">
+</p>
 
-![Daily developer quote with author and source](./quote.svg)
+<h2 align="center">💬 Daily quote &amp; programming joke</h2>
 
-![Programming joke of the day](./joke.svg)
+<p align="center">
+  <img src="./quote.svg" alt="Daily developer quote with author and source" width="100%">
+</p>
 
-![Thanks for stopping by!](./footer.svg)
+<p align="center">
+  <img src="./joke.svg" alt="Programming joke of the day" width="100%">
+</p>
+
+<p align="center">
+  <img src="./footer.svg" alt="Thanks for stopping by!" width="100%">
+</p>
