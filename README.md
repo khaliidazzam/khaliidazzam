@@ -21,3 +21,9 @@ I built the team section so visitors can see who worked on the project and what 
 ## 📊 GitHub stats
 
 [![Contributions and commits over the past year, current public repository count, and weekly activity](./stats.svg)](https://github.com/khaliidazzam#year-list-container)
+
+![Most used languages by code size across my public repositories, excluding forks](./languages.svg)
+
+## 🐍 Contribution snake
+
+![A snake collecting contributions from my GitHub calendar over the past year](./snake.svg)
