@@ -6,9 +6,27 @@
 
 I build web interfaces with **HTML, CSS, and vanilla JavaScript**. At [InnovEgypt in Giza](https://www.linkedin.com/posts/kmmia92_innovegypt-creativagiza-innovation-activity-7168925497475682304-n8oF), my team and I developed a startup idea that experts from ITIDA and TIEC reviewed.
 
-[![LinkedIn](./linkedin.svg)](https://www.linkedin.com/in/khaliidazzam/) &nbsp; [![GitHub repositories](./github.svg)](https://github.com/khaliidazzam?tab=repositories) &nbsp; [![Website](./website.svg)](https://example.com/) &nbsp; [![Email](./email.svg)](mailto:hello@example.com)
+<p align="center">
+  <a href="https://www.linkedin.com/in/khaliidazzam/"><img src="./linkedin.svg" alt="LinkedIn"></a>
+  <a href="https://github.com/khaliidazzam?tab=repositories"><img src="./github.svg" alt="GitHub repositories"></a>
+  <a href="https://example.com/"><img src="./website.svg" alt="Website"></a>
+  <a href="mailto:hello@example.com"><img src="./email.svg" alt="Email"></a>
+</p>
 
-[![Facebook](./facebook.svg)](https://www.facebook.com/) &nbsp; [![Instagram](./instagram.svg)](https://www.instagram.com/) &nbsp; [![X](./x.svg)](https://x.com/) &nbsp; [![Threads](./threads.svg)](https://www.threads.com/) &nbsp; [![Linktree](./linktree.svg)](https://linktr.ee/)
+<p align="center">
+  <a href="https://www.facebook.com/"><img src="./facebook.svg" alt="Facebook"></a>
+  <a href="https://www.instagram.com/"><img src="./instagram.svg" alt="Instagram"></a>
+  <a href="https://x.com/"><img src="./x.svg" alt="X"></a>
+  <a href="https://www.threads.com/"><img src="./threads.svg" alt="Threads"></a>
+  <a href="https://linktr.ee/"><img src="./linktree.svg" alt="Linktree"></a>
+</p>
+
+<p align="center">
+  <a href="https://www.youtube.com/"><img src="./youtube.svg" alt="YouTube"></a>
+  <a href="https://www.tiktok.com/"><img src="./tiktok.svg" alt="TikTok"></a>
+  <a href="https://www.behance.net/"><img src="./behance.svg" alt="Behance"></a>
+  <a href="https://dribbble.com/"><img src="./dribbble.svg" alt="Dribbble"></a>
+</p>
 
 ![CSS being typed as a golden sun rises over a mountain lake in the preview](./coding.gif)
 
