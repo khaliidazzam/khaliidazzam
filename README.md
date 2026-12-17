@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./intro.svg" alt="Creating stuff on the internet." width="100%">
+  <img src="./intro.svg" alt="Hi, I'm Khalid Azzam · Software Engineer · Creative Director" width="100%">
 </p>
 
 <h1 align="center">👋 Hi, I’m Khalid Azzam</h1>
