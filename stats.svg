@@ -1,69 +1,636 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="246" viewBox="0 0 900 246">
 <title>GitHub activity for Khalid Azzam</title>
-<defs><linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#101828"/><stop offset="1" stop-color="#20345a"/></linearGradient></defs>
-<rect width="900" height="246" rx="18" fill="url(#bg)"/>
-<g font-family="Arial, sans-serif" text-anchor="middle" fill="#f2f6ff">
-<path d="M300 30v86M600 30v86" stroke="#465979"/>
+<clipPath id="screen"><rect width="900" height="246" rx="18"/></clipPath>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0H4" stroke="#59ffa2" opacity=".06"/></pattern>
+<style>@keyframes rain{from{transform:translateY(-16px)}to{transform:translateY(374px)}}@media (prefers-reduced-motion:no-preference){.drop{animation:rain linear infinite}}</style>
+<g clip-path="url(#screen)">
+<rect width="900" height="246" fill="#000a05"/>
+<g font-family="monospace" font-size="12" text-anchor="middle" fill="#22ff73">
+<g transform="translate(10 0)" opacity="0.38"><g class="drop" transform="translate(0 289)" style="animation-duration:6.85s;animation-delay:-5.36s">
+<text y="0" opacity="1.00">ツ</text>
+<text y="-14" opacity="0.80">4</text>
+<text y="-28" opacity="0.64">サ</text>
+<text y="-42" opacity="0.51">カ</text>
+<text y="-56" opacity="0.41">ハ</text>
+<text y="-70" opacity="0.33">9</text>
+<text y="-84" opacity="0.26">0</text>
+<text y="-98" opacity="0.21">ロ</text>
+</g></g>
+<g transform="translate(26 0)" opacity="0.38"><g class="drop" transform="translate(0 229)" style="animation-duration:5.40s;animation-delay:-3.39s">
+<text y="0" opacity="1.00">ナ</text>
+<text y="-14" opacity="0.80">カ</text>
+<text y="-28" opacity="0.64">ト</text>
+<text y="-42" opacity="0.51">イ</text>
+<text y="-56" opacity="0.41">ロ</text>
+<text y="-70" opacity="0.33">1</text>
+<text y="-84" opacity="0.26">オ</text>
+<text y="-98" opacity="0.21">ツ</text>
+</g></g>
+<g transform="translate(42 0)" opacity="0.10"><g class="drop" transform="translate(0 263)" style="animation-duration:5.47s;animation-delay:-3.91s">
+<text y="0" opacity="1.00">カ</text>
+<text y="-14" opacity="0.80">タ</text>
+<text y="-28" opacity="0.64">コ</text>
+<text y="-42" opacity="0.51">フ</text>
+<text y="-56" opacity="0.41">ト</text>
+<text y="-70" opacity="0.33">ユ</text>
+<text y="-84" opacity="0.26">コ</text>
+<text y="-98" opacity="0.21">ユ</text>
+</g></g>
+<g transform="translate(58 0)" opacity="0.15"><g class="drop" transform="translate(0 353)" style="animation-duration:9.80s;animation-delay:-9.27s">
+<text y="0" opacity="1.00">7</text>
+<text y="-14" opacity="0.80">テ</text>
+<text y="-28" opacity="0.64">ナ</text>
+<text y="-42" opacity="0.51">イ</text>
+<text y="-56" opacity="0.41">9</text>
+<text y="-70" opacity="0.33">キ</text>
+<text y="-84" opacity="0.26">コ</text>
+<text y="-98" opacity="0.21">キ</text>
+</g></g>
+<g transform="translate(74 0)" opacity="0.15"><g class="drop" transform="translate(0 127)" style="animation-duration:8.92s;animation-delay:-3.27s">
+<text y="0" opacity="1.00">ヨ</text>
+<text y="-14" opacity="0.80">ツ</text>
+<text y="-28" opacity="0.64">シ</text>
+<text y="-42" opacity="0.51">タ</text>
+<text y="-56" opacity="0.41">ア</text>
+<text y="-70" opacity="0.33">ヘ</text>
+<text y="-84" opacity="0.26">1</text>
+<text y="-98" opacity="0.21">ヨ</text>
+</g></g>
+<g transform="translate(90 0)" opacity="0.20"><g class="drop" transform="translate(0 -4)" style="animation-duration:8.52s;animation-delay:-0.26s">
+<text y="0" opacity="1.00">シ</text>
+<text y="-14" opacity="0.80">オ</text>
+<text y="-28" opacity="0.64">ハ</text>
+<text y="-42" opacity="0.51">ツ</text>
+<text y="-56" opacity="0.41">シ</text>
+<text y="-70" opacity="0.33">7</text>
+<text y="-84" opacity="0.26">ロ</text>
+<text y="-98" opacity="0.21">サ</text>
+</g></g>
+<g transform="translate(106 0)" opacity="0.16"><g class="drop" transform="translate(0 136)" style="animation-duration:5.66s;animation-delay:-2.21s">
+<text y="0" opacity="1.00">ロ</text>
+<text y="-14" opacity="0.80">ト</text>
+<text y="-28" opacity="0.64">シ</text>
+<text y="-42" opacity="0.51">フ</text>
+<text y="-56" opacity="0.41">ヘ</text>
+<text y="-70" opacity="0.33">3</text>
+<text y="-84" opacity="0.26">ロ</text>
+<text y="-98" opacity="0.21">キ</text>
+</g></g>
+<g transform="translate(122 0)" opacity="0.17"><g class="drop" transform="translate(0 343)" style="animation-duration:8.16s;animation-delay:-7.51s">
+<text y="0" opacity="1.00">サ</text>
+<text y="-14" opacity="0.80">ミ</text>
+<text y="-28" opacity="0.64">0</text>
+<text y="-42" opacity="0.51">3</text>
+<text y="-56" opacity="0.41">ナ</text>
+<text y="-70" opacity="0.33">オ</text>
+<text y="-84" opacity="0.26">ト</text>
+<text y="-98" opacity="0.21">1</text>
+</g></g>
+<g transform="translate(138 0)" opacity="0.13"><g class="drop" transform="translate(0 130)" style="animation-duration:6.47s;animation-delay:-2.42s">
+<text y="0" opacity="1.00">ネ</text>
+<text y="-14" opacity="0.80">フ</text>
+<text y="-28" opacity="0.64">3</text>
+<text y="-42" opacity="0.51">ユ</text>
+<text y="-56" opacity="0.41">ロ</text>
+<text y="-70" opacity="0.33">ヘ</text>
+<text y="-84" opacity="0.26">イ</text>
+<text y="-98" opacity="0.21">7</text>
+</g></g>
+<g transform="translate(154 0)" opacity="0.15"><g class="drop" transform="translate(0 57)" style="animation-duration:5.70s;animation-delay:-1.07s">
+<text y="0" opacity="1.00">ネ</text>
+<text y="-14" opacity="0.80">ア</text>
+<text y="-28" opacity="0.64">ト</text>
+<text y="-42" opacity="0.51">4</text>
+<text y="-56" opacity="0.41">フ</text>
+<text y="-70" opacity="0.33">ミ</text>
+<text y="-84" opacity="0.26">ト</text>
+<text y="-98" opacity="0.21">3</text>
+</g></g>
+<g transform="translate(170 0)" opacity="0.09"><g class="drop" transform="translate(0 270)" style="animation-duration:8.66s;animation-delay:-6.35s">
+<text y="0" opacity="1.00">カ</text>
+<text y="-14" opacity="0.80">1</text>
+<text y="-28" opacity="0.64">テ</text>
+<text y="-42" opacity="0.51">ト</text>
+<text y="-56" opacity="0.41">リ</text>
+<text y="-70" opacity="0.33">タ</text>
+<text y="-84" opacity="0.26">テ</text>
+<text y="-98" opacity="0.21">ロ</text>
+</g></g>
+<g transform="translate(186 0)" opacity="0.21"><g class="drop" transform="translate(0 112)" style="animation-duration:9.58s;animation-delay:-3.14s">
+<text y="0" opacity="1.00">3</text>
+<text y="-14" opacity="0.80">イ</text>
+<text y="-28" opacity="0.64">キ</text>
+<text y="-42" opacity="0.51">1</text>
+<text y="-56" opacity="0.41">コ</text>
+<text y="-70" opacity="0.33">0</text>
+<text y="-84" opacity="0.26">9</text>
+<text y="-98" opacity="0.21">ナ</text>
+</g></g>
+<g transform="translate(202 0)" opacity="0.15"><g class="drop" transform="translate(0 105)" style="animation-duration:6.45s;animation-delay:-2.00s">
+<text y="0" opacity="1.00">ロ</text>
+<text y="-14" opacity="0.80">ナ</text>
+<text y="-28" opacity="0.64">9</text>
+<text y="-42" opacity="0.51">ハ</text>
+<text y="-56" opacity="0.41">ツ</text>
+<text y="-70" opacity="0.33">ハ</text>
+<text y="-84" opacity="0.26">リ</text>
+<text y="-98" opacity="0.21">ナ</text>
+</g></g>
+<g transform="translate(218 0)" opacity="0.15"><g class="drop" transform="translate(0 308)" style="animation-duration:7.08s;animation-delay:-5.88s">
+<text y="0" opacity="1.00">ト</text>
+<text y="-14" opacity="0.80">ネ</text>
+<text y="-28" opacity="0.64">ト</text>
+<text y="-42" opacity="0.51">4</text>
+<text y="-56" opacity="0.41">ア</text>
+<text y="-70" opacity="0.33">タ</text>
+<text y="-84" opacity="0.26">ト</text>
+<text y="-98" opacity="0.21">ウ</text>
+</g></g>
+<g transform="translate(234 0)" opacity="0.18"><g class="drop" transform="translate(0 166)" style="animation-duration:9.72s;animation-delay:-4.54s">
+<text y="0" opacity="1.00">9</text>
+<text y="-14" opacity="0.80">コ</text>
+<text y="-28" opacity="0.64">ア</text>
+<text y="-42" opacity="0.51">ア</text>
+<text y="-56" opacity="0.41">ロ</text>
+<text y="-70" opacity="0.33">ロ</text>
+<text y="-84" opacity="0.26">キ</text>
+<text y="-98" opacity="0.21">ネ</text>
+</g></g>
+<g transform="translate(250 0)" opacity="0.15"><g class="drop" transform="translate(0 76)" style="animation-duration:7.40s;animation-delay:-1.75s">
+<text y="0" opacity="1.00">9</text>
+<text y="-14" opacity="0.80">ツ</text>
+<text y="-28" opacity="0.64">ナ</text>
+<text y="-42" opacity="0.51">ヘ</text>
+<text y="-56" opacity="0.41">テ</text>
+<text y="-70" opacity="0.33">シ</text>
+<text y="-84" opacity="0.26">カ</text>
+<text y="-98" opacity="0.21">9</text>
+</g></g>
+<g transform="translate(266 0)" opacity="0.18"><g class="drop" transform="translate(0 245)" style="animation-duration:5.56s;animation-delay:-3.72s">
+<text y="0" opacity="1.00">ハ</text>
+<text y="-14" opacity="0.80">シ</text>
+<text y="-28" opacity="0.64">フ</text>
+<text y="-42" opacity="0.51">テ</text>
+<text y="-56" opacity="0.41">9</text>
+<text y="-70" opacity="0.33">7</text>
+<text y="-84" opacity="0.26">ウ</text>
+<text y="-98" opacity="0.21">コ</text>
+</g></g>
+<g transform="translate(282 0)" opacity="0.15"><g class="drop" transform="translate(0 59)" style="animation-duration:8.18s;animation-delay:-1.57s">
+<text y="0" opacity="1.00">ロ</text>
+<text y="-14" opacity="0.80">ヨ</text>
+<text y="-28" opacity="0.64">ヨ</text>
+<text y="-42" opacity="0.51">9</text>
+<text y="-56" opacity="0.41">キ</text>
+<text y="-70" opacity="0.33">ユ</text>
+<text y="-84" opacity="0.26">7</text>
+<text y="-98" opacity="0.21">フ</text>
+</g></g>
+<g transform="translate(298 0)" opacity="0.15"><g class="drop" transform="translate(0 369)" style="animation-duration:6.91s;animation-delay:-6.82s">
+<text y="0" opacity="1.00">3</text>
+<text y="-14" opacity="0.80">9</text>
+<text y="-28" opacity="0.64">オ</text>
+<text y="-42" opacity="0.51">キ</text>
+<text y="-56" opacity="0.41">イ</text>
+<text y="-70" opacity="0.33">シ</text>
+<text y="-84" opacity="0.26">ネ</text>
+<text y="-98" opacity="0.21">タ</text>
+</g></g>
+<g transform="translate(314 0)" opacity="0.10"><g class="drop" transform="translate(0 -15)" style="animation-duration:5.43s;animation-delay:-0.01s">
+<text y="0" opacity="1.00">1</text>
+<text y="-14" opacity="0.80">ハ</text>
+<text y="-28" opacity="0.64">コ</text>
+<text y="-42" opacity="0.51">ア</text>
+<text y="-56" opacity="0.41">タ</text>
+<text y="-70" opacity="0.33">コ</text>
+<text y="-84" opacity="0.26">ヨ</text>
+<text y="-98" opacity="0.21">ア</text>
+</g></g>
+<g transform="translate(330 0)" opacity="0.08"><g class="drop" transform="translate(0 77)" style="animation-duration:7.25s;animation-delay:-1.73s">
+<text y="0" opacity="1.00">ユ</text>
+<text y="-14" opacity="0.80">コ</text>
+<text y="-28" opacity="0.64">シ</text>
+<text y="-42" opacity="0.51">0</text>
+<text y="-56" opacity="0.41">タ</text>
+<text y="-70" opacity="0.33">ロ</text>
+<text y="-84" opacity="0.26">9</text>
+<text y="-98" opacity="0.21">7</text>
+</g></g>
+<g transform="translate(346 0)" opacity="0.15"><g class="drop" transform="translate(0 215)" style="animation-duration:5.66s;animation-delay:-3.35s">
+<text y="0" opacity="1.00">リ</text>
+<text y="-14" opacity="0.80">ナ</text>
+<text y="-28" opacity="0.64">シ</text>
+<text y="-42" opacity="0.51">テ</text>
+<text y="-56" opacity="0.41">4</text>
+<text y="-70" opacity="0.33">ネ</text>
+<text y="-84" opacity="0.26">9</text>
+<text y="-98" opacity="0.21">0</text>
+</g></g>
+<g transform="translate(362 0)" opacity="0.13"><g class="drop" transform="translate(0 211)" style="animation-duration:9.57s;animation-delay:-5.57s">
+<text y="0" opacity="1.00">キ</text>
+<text y="-14" opacity="0.80">キ</text>
+<text y="-28" opacity="0.64">テ</text>
+<text y="-42" opacity="0.51">7</text>
+<text y="-56" opacity="0.41">シ</text>
+<text y="-70" opacity="0.33">ア</text>
+<text y="-84" opacity="0.26">1</text>
+<text y="-98" opacity="0.21">ヨ</text>
+</g></g>
+<g transform="translate(378 0)" opacity="0.13"><g class="drop" transform="translate(0 -4)" style="animation-duration:9.33s;animation-delay:-0.29s">
+<text y="0" opacity="1.00">イ</text>
+<text y="-14" opacity="0.80">4</text>
+<text y="-28" opacity="0.64">サ</text>
+<text y="-42" opacity="0.51">ミ</text>
+<text y="-56" opacity="0.41">ナ</text>
+<text y="-70" opacity="0.33">3</text>
+<text y="-84" opacity="0.26">0</text>
+<text y="-98" opacity="0.21">3</text>
+</g></g>
+<g transform="translate(394 0)" opacity="0.12"><g class="drop" transform="translate(0 143)" style="animation-duration:6.18s;animation-delay:-2.52s">
+<text y="0" opacity="1.00">ミ</text>
+<text y="-14" opacity="0.80">4</text>
+<text y="-28" opacity="0.64">ヘ</text>
+<text y="-42" opacity="0.51">カ</text>
+<text y="-56" opacity="0.41">4</text>
+<text y="-70" opacity="0.33">7</text>
+<text y="-84" opacity="0.26">リ</text>
+<text y="-98" opacity="0.21">3</text>
+</g></g>
+<g transform="translate(410 0)" opacity="0.21"><g class="drop" transform="translate(0 143)" style="animation-duration:6.30s;animation-delay:-2.57s">
+<text y="0" opacity="1.00">ツ</text>
+<text y="-14" opacity="0.80">3</text>
+<text y="-28" opacity="0.64">0</text>
+<text y="-42" opacity="0.51">9</text>
+<text y="-56" opacity="0.41">キ</text>
+<text y="-70" opacity="0.33">ロ</text>
+<text y="-84" opacity="0.26">シ</text>
+<text y="-98" opacity="0.21">ウ</text>
+</g></g>
+<g transform="translate(426 0)" opacity="0.20"><g class="drop" transform="translate(0 139)" style="animation-duration:9.70s;animation-delay:-3.85s">
+<text y="0" opacity="1.00">コ</text>
+<text y="-14" opacity="0.80">9</text>
+<text y="-28" opacity="0.64">ヨ</text>
+<text y="-42" opacity="0.51">リ</text>
+<text y="-56" opacity="0.41">リ</text>
+<text y="-70" opacity="0.33">サ</text>
+<text y="-84" opacity="0.26">サ</text>
+<text y="-98" opacity="0.21">4</text>
+</g></g>
+<g transform="translate(442 0)" opacity="0.11"><g class="drop" transform="translate(0 285)" style="animation-duration:9.75s;animation-delay:-7.52s">
+<text y="0" opacity="1.00">リ</text>
+<text y="-14" opacity="0.80">オ</text>
+<text y="-28" opacity="0.64">キ</text>
+<text y="-42" opacity="0.51">コ</text>
+<text y="-56" opacity="0.41">ア</text>
+<text y="-70" opacity="0.33">ナ</text>
+<text y="-84" opacity="0.26">フ</text>
+<text y="-98" opacity="0.21">3</text>
+</g></g>
+<g transform="translate(458 0)" opacity="0.21"><g class="drop" transform="translate(0 121)" style="animation-duration:9.41s;animation-delay:-3.30s">
+<text y="0" opacity="1.00">9</text>
+<text y="-14" opacity="0.80">ロ</text>
+<text y="-28" opacity="0.64">ツ</text>
+<text y="-42" opacity="0.51">シ</text>
+<text y="-56" opacity="0.41">リ</text>
+<text y="-70" opacity="0.33">リ</text>
+<text y="-84" opacity="0.26">ア</text>
+<text y="-98" opacity="0.21">カ</text>
+</g></g>
+<g transform="translate(474 0)" opacity="0.11"><g class="drop" transform="translate(0 339)" style="animation-duration:6.06s;animation-delay:-5.52s">
+<text y="0" opacity="1.00">4</text>
+<text y="-14" opacity="0.80">ロ</text>
+<text y="-28" opacity="0.64">カ</text>
+<text y="-42" opacity="0.51">フ</text>
+<text y="-56" opacity="0.41">ロ</text>
+<text y="-70" opacity="0.33">ト</text>
+<text y="-84" opacity="0.26">ウ</text>
+<text y="-98" opacity="0.21">ウ</text>
+</g></g>
+<g transform="translate(490 0)" opacity="0.14"><g class="drop" transform="translate(0 275)" style="animation-duration:5.78s;animation-delay:-4.31s">
+<text y="0" opacity="1.00">キ</text>
+<text y="-14" opacity="0.80">7</text>
+<text y="-28" opacity="0.64">ヘ</text>
+<text y="-42" opacity="0.51">ネ</text>
+<text y="-56" opacity="0.41">ト</text>
+<text y="-70" opacity="0.33">1</text>
+<text y="-84" opacity="0.26">タ</text>
+<text y="-98" opacity="0.21">テ</text>
+</g></g>
+<g transform="translate(506 0)" opacity="0.10"><g class="drop" transform="translate(0 184)" style="animation-duration:5.21s;animation-delay:-2.67s">
+<text y="0" opacity="1.00">3</text>
+<text y="-14" opacity="0.80">フ</text>
+<text y="-28" opacity="0.64">イ</text>
+<text y="-42" opacity="0.51">ロ</text>
+<text y="-56" opacity="0.41">ウ</text>
+<text y="-70" opacity="0.33">ト</text>
+<text y="-84" opacity="0.26">イ</text>
+<text y="-98" opacity="0.21">ウ</text>
+</g></g>
+<g transform="translate(522 0)" opacity="0.13"><g class="drop" transform="translate(0 125)" style="animation-duration:6.64s;animation-delay:-2.40s">
+<text y="0" opacity="1.00">フ</text>
+<text y="-14" opacity="0.80">ナ</text>
+<text y="-28" opacity="0.64">1</text>
+<text y="-42" opacity="0.51">イ</text>
+<text y="-56" opacity="0.41">ミ</text>
+<text y="-70" opacity="0.33">オ</text>
+<text y="-84" opacity="0.26">ア</text>
+<text y="-98" opacity="0.21">イ</text>
+</g></g>
+<g transform="translate(538 0)" opacity="0.10"><g class="drop" transform="translate(0 235)" style="animation-duration:9.62s;animation-delay:-6.19s">
+<text y="0" opacity="1.00">ネ</text>
+<text y="-14" opacity="0.80">ネ</text>
+<text y="-28" opacity="0.64">ウ</text>
+<text y="-42" opacity="0.51">オ</text>
+<text y="-56" opacity="0.41">9</text>
+<text y="-70" opacity="0.33">ロ</text>
+<text y="-84" opacity="0.26">ヘ</text>
+<text y="-98" opacity="0.21">ネ</text>
+</g></g>
+<g transform="translate(554 0)" opacity="0.13"><g class="drop" transform="translate(0 226)" style="animation-duration:7.29s;animation-delay:-4.52s">
+<text y="0" opacity="1.00">イ</text>
+<text y="-14" opacity="0.80">ハ</text>
+<text y="-28" opacity="0.64">リ</text>
+<text y="-42" opacity="0.51">リ</text>
+<text y="-56" opacity="0.41">4</text>
+<text y="-70" opacity="0.33">ナ</text>
+<text y="-84" opacity="0.26">3</text>
+<text y="-98" opacity="0.21">ナ</text>
+</g></g>
+<g transform="translate(570 0)" opacity="0.11"><g class="drop" transform="translate(0 47)" style="animation-duration:5.21s;animation-delay:-0.84s">
+<text y="0" opacity="1.00">イ</text>
+<text y="-14" opacity="0.80">テ</text>
+<text y="-28" opacity="0.64">サ</text>
+<text y="-42" opacity="0.51">ヨ</text>
+<text y="-56" opacity="0.41">カ</text>
+<text y="-70" opacity="0.33">7</text>
+<text y="-84" opacity="0.26">シ</text>
+<text y="-98" opacity="0.21">9</text>
+</g></g>
+<g transform="translate(586 0)" opacity="0.13"><g class="drop" transform="translate(0 184)" style="animation-duration:5.37s;animation-delay:-2.75s">
+<text y="0" opacity="1.00">ハ</text>
+<text y="-14" opacity="0.80">ア</text>
+<text y="-28" opacity="0.64">リ</text>
+<text y="-42" opacity="0.51">ミ</text>
+<text y="-56" opacity="0.41">ハ</text>
+<text y="-70" opacity="0.33">ロ</text>
+<text y="-84" opacity="0.26">フ</text>
+<text y="-98" opacity="0.21">タ</text>
+</g></g>
+<g transform="translate(602 0)" opacity="0.15"><g class="drop" transform="translate(0 -10)" style="animation-duration:8.04s;animation-delay:-0.12s">
+<text y="0" opacity="1.00">キ</text>
+<text y="-14" opacity="0.80">シ</text>
+<text y="-28" opacity="0.64">カ</text>
+<text y="-42" opacity="0.51">フ</text>
+<text y="-56" opacity="0.41">ネ</text>
+<text y="-70" opacity="0.33">キ</text>
+<text y="-84" opacity="0.26">9</text>
+<text y="-98" opacity="0.21">ア</text>
+</g></g>
+<g transform="translate(618 0)" opacity="0.19"><g class="drop" transform="translate(0 31)" style="animation-duration:6.55s;animation-delay:-0.79s">
+<text y="0" opacity="1.00">ハ</text>
+<text y="-14" opacity="0.80">オ</text>
+<text y="-28" opacity="0.64">ユ</text>
+<text y="-42" opacity="0.51">ミ</text>
+<text y="-56" opacity="0.41">ツ</text>
+<text y="-70" opacity="0.33">フ</text>
+<text y="-84" opacity="0.26">タ</text>
+<text y="-98" opacity="0.21">3</text>
+</g></g>
+<g transform="translate(634 0)" opacity="0.08"><g class="drop" transform="translate(0 267)" style="animation-duration:7.54s;animation-delay:-5.47s">
+<text y="0" opacity="1.00">3</text>
+<text y="-14" opacity="0.80">ト</text>
+<text y="-28" opacity="0.64">4</text>
+<text y="-42" opacity="0.51">1</text>
+<text y="-56" opacity="0.41">タ</text>
+<text y="-70" opacity="0.33">イ</text>
+<text y="-84" opacity="0.26">ヘ</text>
+<text y="-98" opacity="0.21">9</text>
+</g></g>
+<g transform="translate(650 0)" opacity="0.16"><g class="drop" transform="translate(0 291)" style="animation-duration:5.75s;animation-delay:-4.53s">
+<text y="0" opacity="1.00">9</text>
+<text y="-14" opacity="0.80">ネ</text>
+<text y="-28" opacity="0.64">ネ</text>
+<text y="-42" opacity="0.51">オ</text>
+<text y="-56" opacity="0.41">イ</text>
+<text y="-70" opacity="0.33">シ</text>
+<text y="-84" opacity="0.26">タ</text>
+<text y="-98" opacity="0.21">7</text>
+</g></g>
+<g transform="translate(666 0)" opacity="0.08"><g class="drop" transform="translate(0 265)" style="animation-duration:8.46s;animation-delay:-6.10s">
+<text y="0" opacity="1.00">サ</text>
+<text y="-14" opacity="0.80">ロ</text>
+<text y="-28" opacity="0.64">7</text>
+<text y="-42" opacity="0.51">ア</text>
+<text y="-56" opacity="0.41">キ</text>
+<text y="-70" opacity="0.33">ツ</text>
+<text y="-84" opacity="0.26">フ</text>
+<text y="-98" opacity="0.21">9</text>
+</g></g>
+<g transform="translate(682 0)" opacity="0.12"><g class="drop" transform="translate(0 237)" style="animation-duration:8.46s;animation-delay:-5.49s">
+<text y="0" opacity="1.00">9</text>
+<text y="-14" opacity="0.80">ハ</text>
+<text y="-28" opacity="0.64">7</text>
+<text y="-42" opacity="0.51">ミ</text>
+<text y="-56" opacity="0.41">オ</text>
+<text y="-70" opacity="0.33">ア</text>
+<text y="-84" opacity="0.26">キ</text>
+<text y="-98" opacity="0.21">4</text>
+</g></g>
+<g transform="translate(698 0)" opacity="0.14"><g class="drop" transform="translate(0 90)" style="animation-duration:6.40s;animation-delay:-1.74s">
+<text y="0" opacity="1.00">リ</text>
+<text y="-14" opacity="0.80">3</text>
+<text y="-28" opacity="0.64">ア</text>
+<text y="-42" opacity="0.51">オ</text>
+<text y="-56" opacity="0.41">ツ</text>
+<text y="-70" opacity="0.33">9</text>
+<text y="-84" opacity="0.26">コ</text>
+<text y="-98" opacity="0.21">コ</text>
+</g></g>
+<g transform="translate(714 0)" opacity="0.20"><g class="drop" transform="translate(0 25)" style="animation-duration:8.55s;animation-delay:-0.90s">
+<text y="0" opacity="1.00">ナ</text>
+<text y="-14" opacity="0.80">ロ</text>
+<text y="-28" opacity="0.64">タ</text>
+<text y="-42" opacity="0.51">タ</text>
+<text y="-56" opacity="0.41">ナ</text>
+<text y="-70" opacity="0.33">7</text>
+<text y="-84" opacity="0.26">7</text>
+<text y="-98" opacity="0.21">オ</text>
+</g></g>
+<g transform="translate(730 0)" opacity="0.21"><g class="drop" transform="translate(0 7)" style="animation-duration:7.76s;animation-delay:-0.46s">
+<text y="0" opacity="1.00">テ</text>
+<text y="-14" opacity="0.80">7</text>
+<text y="-28" opacity="0.64">リ</text>
+<text y="-42" opacity="0.51">オ</text>
+<text y="-56" opacity="0.41">リ</text>
+<text y="-70" opacity="0.33">サ</text>
+<text y="-84" opacity="0.26">ミ</text>
+<text y="-98" opacity="0.21">ネ</text>
+</g></g>
+<g transform="translate(746 0)" opacity="0.15"><g class="drop" transform="translate(0 196)" style="animation-duration:8.82s;animation-delay:-4.79s">
+<text y="0" opacity="1.00">ミ</text>
+<text y="-14" opacity="0.80">9</text>
+<text y="-28" opacity="0.64">テ</text>
+<text y="-42" opacity="0.51">0</text>
+<text y="-56" opacity="0.41">イ</text>
+<text y="-70" opacity="0.33">ユ</text>
+<text y="-84" opacity="0.26">ト</text>
+<text y="-98" opacity="0.21">リ</text>
+</g></g>
+<g transform="translate(762 0)" opacity="0.08"><g class="drop" transform="translate(0 371)" style="animation-duration:6.46s;animation-delay:-6.41s">
+<text y="0" opacity="1.00">タ</text>
+<text y="-14" opacity="0.80">ミ</text>
+<text y="-28" opacity="0.64">ミ</text>
+<text y="-42" opacity="0.51">イ</text>
+<text y="-56" opacity="0.41">ロ</text>
+<text y="-70" opacity="0.33">フ</text>
+<text y="-84" opacity="0.26">4</text>
+<text y="-98" opacity="0.21">0</text>
+</g></g>
+<g transform="translate(778 0)" opacity="0.13"><g class="drop" transform="translate(0 346)" style="animation-duration:7.88s;animation-delay:-7.31s">
+<text y="0" opacity="1.00">カ</text>
+<text y="-14" opacity="0.80">ア</text>
+<text y="-28" opacity="0.64">0</text>
+<text y="-42" opacity="0.51">ミ</text>
+<text y="-56" opacity="0.41">3</text>
+<text y="-70" opacity="0.33">イ</text>
+<text y="-84" opacity="0.26">テ</text>
+<text y="-98" opacity="0.21">1</text>
+</g></g>
+<g transform="translate(794 0)" opacity="0.13"><g class="drop" transform="translate(0 31)" style="animation-duration:9.34s;animation-delay:-1.13s">
+<text y="0" opacity="1.00">イ</text>
+<text y="-14" opacity="0.80">オ</text>
+<text y="-28" opacity="0.64">1</text>
+<text y="-42" opacity="0.51">3</text>
+<text y="-56" opacity="0.41">フ</text>
+<text y="-70" opacity="0.33">ロ</text>
+<text y="-84" opacity="0.26">ヘ</text>
+<text y="-98" opacity="0.21">ヨ</text>
+</g></g>
+<g transform="translate(810 0)" opacity="0.09"><g class="drop" transform="translate(0 105)" style="animation-duration:5.78s;animation-delay:-1.79s">
+<text y="0" opacity="1.00">ミ</text>
+<text y="-14" opacity="0.80">ユ</text>
+<text y="-28" opacity="0.64">ユ</text>
+<text y="-42" opacity="0.51">4</text>
+<text y="-56" opacity="0.41">ロ</text>
+<text y="-70" opacity="0.33">ウ</text>
+<text y="-84" opacity="0.26">リ</text>
+<text y="-98" opacity="0.21">ミ</text>
+</g></g>
+<g transform="translate(826 0)" opacity="0.11"><g class="drop" transform="translate(0 271)" style="animation-duration:6.83s;animation-delay:-5.02s">
+<text y="0" opacity="1.00">3</text>
+<text y="-14" opacity="0.80">3</text>
+<text y="-28" opacity="0.64">ウ</text>
+<text y="-42" opacity="0.51">ナ</text>
+<text y="-56" opacity="0.41">リ</text>
+<text y="-70" opacity="0.33">ト</text>
+<text y="-84" opacity="0.26">3</text>
+<text y="-98" opacity="0.21">7</text>
+</g></g>
+<g transform="translate(842 0)" opacity="0.15"><g class="drop" transform="translate(0 85)" style="animation-duration:5.86s;animation-delay:-1.52s">
+<text y="0" opacity="1.00">タ</text>
+<text y="-14" opacity="0.80">4</text>
+<text y="-28" opacity="0.64">オ</text>
+<text y="-42" opacity="0.51">ヘ</text>
+<text y="-56" opacity="0.41">ロ</text>
+<text y="-70" opacity="0.33">7</text>
+<text y="-84" opacity="0.26">ネ</text>
+<text y="-98" opacity="0.21">ツ</text>
+</g></g>
+<g transform="translate(858 0)" opacity="0.10"><g class="drop" transform="translate(0 86)" style="animation-duration:8.60s;animation-delay:-2.25s">
+<text y="0" opacity="1.00">3</text>
+<text y="-14" opacity="0.80">ト</text>
+<text y="-28" opacity="0.64">ネ</text>
+<text y="-42" opacity="0.51">ナ</text>
+<text y="-56" opacity="0.41">ヘ</text>
+<text y="-70" opacity="0.33">サ</text>
+<text y="-84" opacity="0.26">キ</text>
+<text y="-98" opacity="0.21">キ</text>
+</g></g>
+<g transform="translate(874 0)" opacity="0.38"><g class="drop" transform="translate(0 154)" style="animation-duration:5.14s;animation-delay:-2.24s">
+<text y="0" opacity="1.00">シ</text>
+<text y="-14" opacity="0.80">ト</text>
+<text y="-28" opacity="0.64">イ</text>
+<text y="-42" opacity="0.51">ユ</text>
+<text y="-56" opacity="0.41">フ</text>
+<text y="-70" opacity="0.33">サ</text>
+<text y="-84" opacity="0.26">ツ</text>
+<text y="-98" opacity="0.21">サ</text>
+</g></g>
+<g transform="translate(890 0)" opacity="0.38"><g class="drop" transform="translate(0 35)" style="animation-duration:7.09s;animation-delay:-0.93s">
+<text y="0" opacity="1.00">ア</text>
+<text y="-14" opacity="0.80">4</text>
+<text y="-28" opacity="0.64">オ</text>
+<text y="-42" opacity="0.51">シ</text>
+<text y="-56" opacity="0.41">コ</text>
+<text y="-70" opacity="0.33">ユ</text>
+<text y="-84" opacity="0.26">ネ</text>
+<text y="-98" opacity="0.21">3</text>
+</g></g>
+</g>
+<rect width="900" height="246" fill="url(#scan)"/></g>
+<rect x=".7" y=".7" width="898.6" height="244.6" rx="17.3" stroke="#168946" stroke-opacity=".54" fill="none"/>
+<g font-family="Menlo,Consolas,monospace" text-anchor="middle" fill="#d1ffde">
+<path d="M300 30v86M600 30v86" stroke="#176b3b"/>
 
-<text x="150" y="72" font-size="54" font-weight="bold" fill="#66e3c4">26</text>
+<text x="150" y="72" font-size="54" font-weight="bold" fill="#39ff82">26</text>
 <text x="150" y="110" font-size="25">Contributions</text>
-<text x="450" y="72" font-size="54" font-weight="bold" fill="#acbfff">23</text>
+<text x="450" y="72" font-size="54" font-weight="bold" fill="#8fffb4">23</text>
 <text x="450" y="110" font-size="25">Commits</text>
-<text x="750" y="72" font-size="54" font-weight="bold" fill="#ffd190">3</text>
+<text x="750" y="72" font-size="54" font-weight="bold" fill="#b4ffcb">3</text>
 <text x="750" y="110" font-size="25">Public repos</text>
-<text x="34" y="163" text-anchor="start" font-size="19" fill="#c2cee8">Weekly contributions · past year</text>
-<text x="866" y="163" text-anchor="end" font-size="19" fill="#c2cee8">This week →</text></g>
-<rect x="34.00" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="49.77" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="65.55" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="81.32" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="97.09" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="112.87" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="128.64" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="144.42" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="160.19" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="175.96" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="191.74" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="207.51" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="223.28" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="239.06" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="254.83" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="270.60" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="286.38" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="302.15" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="317.92" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="333.70" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="349.47" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="365.25" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="381.02" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="396.79" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="412.57" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="428.34" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="444.11" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="459.89" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="475.66" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="491.43" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="507.21" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="522.98" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="538.75" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="554.53" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="570.30" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="586.08" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="601.85" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="617.62" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="633.40" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="649.17" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="664.94" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="680.72" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="696.49" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="712.26" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="728.04" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="743.81" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="759.58" y="203.81" width="11.77" height="16.19" rx="3" fill="#66e3c4"/>
-<rect x="775.36" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="791.13" y="185.19" width="11.77" height="34.81" rx="3" fill="#66e3c4"/>
-<rect x="806.91" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="822.68" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="838.45" y="214.00" width="11.77" height="6.00" rx="3" fill="#516483"/>
-<rect x="854.23" y="172.00" width="11.77" height="48.00" rx="3" fill="#66e3c4"/>
+<text x="34" y="163" text-anchor="start" font-size="18" fill="#a1d8b7">Weekly contributions · past year</text>
+<text x="866" y="163" text-anchor="end" font-size="18" fill="#a1d8b7">This week →</text></g>
+<rect x="34.00" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="49.77" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="65.55" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="81.32" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="97.09" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="112.87" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="128.64" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="144.42" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="160.19" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="175.96" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="191.74" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="207.51" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="223.28" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="239.06" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="254.83" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="270.60" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="286.38" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="302.15" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="317.92" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="333.70" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="349.47" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="365.25" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="381.02" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="396.79" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="412.57" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="428.34" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="444.11" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="459.89" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="475.66" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="491.43" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="507.21" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="522.98" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="538.75" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="554.53" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="570.30" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="586.08" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="601.85" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="617.62" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="633.40" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="649.17" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="664.94" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="680.72" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="696.49" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="712.26" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="728.04" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="743.81" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="759.58" y="203.81" width="11.77" height="16.19" rx="3" fill="#39ff82"/>
+<rect x="775.36" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="791.13" y="185.19" width="11.77" height="34.81" rx="3" fill="#39ff82"/>
+<rect x="806.91" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="822.68" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="838.45" y="214.00" width="11.77" height="6.00" rx="3" fill="#236443"/>
+<rect x="854.23" y="172.00" width="11.77" height="48.00" rx="3" fill="#39ff82"/>
 </svg>

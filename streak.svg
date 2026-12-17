@@ -1,18 +1,585 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210">
 <title>GitHub contribution streaks</title>
-<defs><linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#101828"/><stop offset="1" stop-color="#20345a"/></linearGradient></defs>
-<rect width="900" height="210" rx="18" fill="url(#bg)"/>
-<g font-family="Arial,sans-serif" text-anchor="middle" fill="#edf4ff">
-<path d="M450 30V180" stroke="#465979"/>
+<clipPath id="screen"><rect width="900" height="210" rx="18"/></clipPath>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0H4" stroke="#59ffa2" opacity=".06"/></pattern>
+<style>@keyframes rain{from{transform:translateY(-16px)}to{transform:translateY(338px)}}@media (prefers-reduced-motion:no-preference){.drop{animation:rain linear infinite}}</style>
+<g clip-path="url(#screen)">
+<rect width="900" height="210" fill="#000a05"/>
+<g font-family="monospace" font-size="12" text-anchor="middle" fill="#22ff73">
+<g transform="translate(10 0)" opacity="0.38"><g class="drop" transform="translate(0 322)" style="animation-duration:7.68s;animation-delay:-7.34s">
+<text y="0" opacity="1.00">カ</text>
+<text y="-14" opacity="0.80">テ</text>
+<text y="-28" opacity="0.64">シ</text>
+<text y="-42" opacity="0.51">0</text>
+<text y="-56" opacity="0.41">カ</text>
+<text y="-70" opacity="0.33">イ</text>
+<text y="-84" opacity="0.26">ミ</text>
+<text y="-98" opacity="0.21">フ</text>
+</g></g>
+<g transform="translate(26 0)" opacity="0.38"><g class="drop" transform="translate(0 20)" style="animation-duration:7.44s;animation-delay:-0.76s">
+<text y="0" opacity="1.00">コ</text>
+<text y="-14" opacity="0.80">1</text>
+<text y="-28" opacity="0.64">ヨ</text>
+<text y="-42" opacity="0.51">ユ</text>
+<text y="-56" opacity="0.41">ネ</text>
+<text y="-70" opacity="0.33">ヨ</text>
+<text y="-84" opacity="0.26">1</text>
+<text y="-98" opacity="0.21">フ</text>
+</g></g>
+<g transform="translate(42 0)" opacity="0.17"><g class="drop" transform="translate(0 109)" style="animation-duration:9.16s;animation-delay:-3.23s">
+<text y="0" opacity="1.00">4</text>
+<text y="-14" opacity="0.80">ヨ</text>
+<text y="-28" opacity="0.64">ネ</text>
+<text y="-42" opacity="0.51">カ</text>
+<text y="-56" opacity="0.41">カ</text>
+<text y="-70" opacity="0.33">ミ</text>
+<text y="-84" opacity="0.26">テ</text>
+<text y="-98" opacity="0.21">ヘ</text>
+</g></g>
+<g transform="translate(58 0)" opacity="0.16"><g class="drop" transform="translate(0 87)" style="animation-duration:6.03s;animation-delay:-1.76s">
+<text y="0" opacity="1.00">ツ</text>
+<text y="-14" opacity="0.80">4</text>
+<text y="-28" opacity="0.64">3</text>
+<text y="-42" opacity="0.51">ネ</text>
+<text y="-56" opacity="0.41">イ</text>
+<text y="-70" opacity="0.33">タ</text>
+<text y="-84" opacity="0.26">リ</text>
+<text y="-98" opacity="0.21">リ</text>
+</g></g>
+<g transform="translate(74 0)" opacity="0.11"><g class="drop" transform="translate(0 178)" style="animation-duration:8.06s;animation-delay:-4.42s">
+<text y="0" opacity="1.00">サ</text>
+<text y="-14" opacity="0.80">7</text>
+<text y="-28" opacity="0.64">キ</text>
+<text y="-42" opacity="0.51">ヘ</text>
+<text y="-56" opacity="0.41">ツ</text>
+<text y="-70" opacity="0.33">3</text>
+<text y="-84" opacity="0.26">カ</text>
+<text y="-98" opacity="0.21">リ</text>
+</g></g>
+<g transform="translate(90 0)" opacity="0.12"><g class="drop" transform="translate(0 110)" style="animation-duration:9.49s;animation-delay:-3.38s">
+<text y="0" opacity="1.00">オ</text>
+<text y="-14" opacity="0.80">ト</text>
+<text y="-28" opacity="0.64">テ</text>
+<text y="-42" opacity="0.51">ナ</text>
+<text y="-56" opacity="0.41">シ</text>
+<text y="-70" opacity="0.33">カ</text>
+<text y="-84" opacity="0.26">4</text>
+<text y="-98" opacity="0.21">オ</text>
+</g></g>
+<g transform="translate(106 0)" opacity="0.15"><g class="drop" transform="translate(0 114)" style="animation-duration:6.58s;animation-delay:-2.42s">
+<text y="0" opacity="1.00">イ</text>
+<text y="-14" opacity="0.80">オ</text>
+<text y="-28" opacity="0.64">0</text>
+<text y="-42" opacity="0.51">ヘ</text>
+<text y="-56" opacity="0.41">ヘ</text>
+<text y="-70" opacity="0.33">0</text>
+<text y="-84" opacity="0.26">1</text>
+<text y="-98" opacity="0.21">ト</text>
+</g></g>
+<g transform="translate(122 0)" opacity="0.12"><g class="drop" transform="translate(0 290)" style="animation-duration:5.70s;animation-delay:-4.93s">
+<text y="0" opacity="1.00">ヨ</text>
+<text y="-14" opacity="0.80">ユ</text>
+<text y="-28" opacity="0.64">サ</text>
+<text y="-42" opacity="0.51">ト</text>
+<text y="-56" opacity="0.41">ト</text>
+<text y="-70" opacity="0.33">シ</text>
+<text y="-84" opacity="0.26">4</text>
+<text y="-98" opacity="0.21">ウ</text>
+</g></g>
+<g transform="translate(138 0)" opacity="0.21"><g class="drop" transform="translate(0 0)" style="animation-duration:6.85s;animation-delay:-0.31s">
+<text y="0" opacity="1.00">9</text>
+<text y="-14" opacity="0.80">4</text>
+<text y="-28" opacity="0.64">イ</text>
+<text y="-42" opacity="0.51">リ</text>
+<text y="-56" opacity="0.41">1</text>
+<text y="-70" opacity="0.33">ユ</text>
+<text y="-84" opacity="0.26">リ</text>
+<text y="-98" opacity="0.21">シ</text>
+</g></g>
+<g transform="translate(154 0)" opacity="0.19"><g class="drop" transform="translate(0 248)" style="animation-duration:9.66s;animation-delay:-7.21s">
+<text y="0" opacity="1.00">ト</text>
+<text y="-14" opacity="0.80">0</text>
+<text y="-28" opacity="0.64">オ</text>
+<text y="-42" opacity="0.51">ト</text>
+<text y="-56" opacity="0.41">3</text>
+<text y="-70" opacity="0.33">フ</text>
+<text y="-84" opacity="0.26">1</text>
+<text y="-98" opacity="0.21">ア</text>
+</g></g>
+<g transform="translate(170 0)" opacity="0.21"><g class="drop" transform="translate(0 56)" style="animation-duration:5.39s;animation-delay:-1.10s">
+<text y="0" opacity="1.00">ネ</text>
+<text y="-14" opacity="0.80">1</text>
+<text y="-28" opacity="0.64">ナ</text>
+<text y="-42" opacity="0.51">4</text>
+<text y="-56" opacity="0.41">ハ</text>
+<text y="-70" opacity="0.33">シ</text>
+<text y="-84" opacity="0.26">オ</text>
+<text y="-98" opacity="0.21">ト</text>
+</g></g>
+<g transform="translate(186 0)" opacity="0.13"><g class="drop" transform="translate(0 230)" style="animation-duration:7.36s;animation-delay:-5.11s">
+<text y="0" opacity="1.00">7</text>
+<text y="-14" opacity="0.80">0</text>
+<text y="-28" opacity="0.64">リ</text>
+<text y="-42" opacity="0.51">タ</text>
+<text y="-56" opacity="0.41">サ</text>
+<text y="-70" opacity="0.33">0</text>
+<text y="-84" opacity="0.26">ヘ</text>
+<text y="-98" opacity="0.21">ツ</text>
+</g></g>
+<g transform="translate(202 0)" opacity="0.13"><g class="drop" transform="translate(0 12)" style="animation-duration:5.28s;animation-delay:-0.42s">
+<text y="0" opacity="1.00">フ</text>
+<text y="-14" opacity="0.80">タ</text>
+<text y="-28" opacity="0.64">4</text>
+<text y="-42" opacity="0.51">ユ</text>
+<text y="-56" opacity="0.41">オ</text>
+<text y="-70" opacity="0.33">ハ</text>
+<text y="-84" opacity="0.26">ウ</text>
+<text y="-98" opacity="0.21">ハ</text>
+</g></g>
+<g transform="translate(218 0)" opacity="0.11"><g class="drop" transform="translate(0 236)" style="animation-duration:8.95s;animation-delay:-6.37s">
+<text y="0" opacity="1.00">9</text>
+<text y="-14" opacity="0.80">イ</text>
+<text y="-28" opacity="0.64">コ</text>
+<text y="-42" opacity="0.51">3</text>
+<text y="-56" opacity="0.41">イ</text>
+<text y="-70" opacity="0.33">シ</text>
+<text y="-84" opacity="0.26">イ</text>
+<text y="-98" opacity="0.21">ハ</text>
+</g></g>
+<g transform="translate(234 0)" opacity="0.14"><g class="drop" transform="translate(0 102)" style="animation-duration:7.93s;animation-delay:-2.64s">
+<text y="0" opacity="1.00">4</text>
+<text y="-14" opacity="0.80">ユ</text>
+<text y="-28" opacity="0.64">ウ</text>
+<text y="-42" opacity="0.51">フ</text>
+<text y="-56" opacity="0.41">0</text>
+<text y="-70" opacity="0.33">ト</text>
+<text y="-84" opacity="0.26">0</text>
+<text y="-98" opacity="0.21">0</text>
+</g></g>
+<g transform="translate(250 0)" opacity="0.20"><g class="drop" transform="translate(0 133)" style="animation-duration:6.39s;animation-delay:-2.69s">
+<text y="0" opacity="1.00">タ</text>
+<text y="-14" opacity="0.80">ヨ</text>
+<text y="-28" opacity="0.64">サ</text>
+<text y="-42" opacity="0.51">イ</text>
+<text y="-56" opacity="0.41">ヨ</text>
+<text y="-70" opacity="0.33">ヨ</text>
+<text y="-84" opacity="0.26">ア</text>
+<text y="-98" opacity="0.21">ツ</text>
+</g></g>
+<g transform="translate(266 0)" opacity="0.18"><g class="drop" transform="translate(0 283)" style="animation-duration:5.29s;animation-delay:-4.46s">
+<text y="0" opacity="1.00">ア</text>
+<text y="-14" opacity="0.80">リ</text>
+<text y="-28" opacity="0.64">ユ</text>
+<text y="-42" opacity="0.51">オ</text>
+<text y="-56" opacity="0.41">1</text>
+<text y="-70" opacity="0.33">タ</text>
+<text y="-84" opacity="0.26">イ</text>
+<text y="-98" opacity="0.21">ロ</text>
+</g></g>
+<g transform="translate(282 0)" opacity="0.15"><g class="drop" transform="translate(0 -7)" style="animation-duration:9.33s;animation-delay:-0.24s">
+<text y="0" opacity="1.00">7</text>
+<text y="-14" opacity="0.80">0</text>
+<text y="-28" opacity="0.64">サ</text>
+<text y="-42" opacity="0.51">ウ</text>
+<text y="-56" opacity="0.41">ミ</text>
+<text y="-70" opacity="0.33">ヘ</text>
+<text y="-84" opacity="0.26">カ</text>
+<text y="-98" opacity="0.21">サ</text>
+</g></g>
+<g transform="translate(298 0)" opacity="0.11"><g class="drop" transform="translate(0 96)" style="animation-duration:8.80s;animation-delay:-2.78s">
+<text y="0" opacity="1.00">イ</text>
+<text y="-14" opacity="0.80">テ</text>
+<text y="-28" opacity="0.64">1</text>
+<text y="-42" opacity="0.51">ミ</text>
+<text y="-56" opacity="0.41">ツ</text>
+<text y="-70" opacity="0.33">リ</text>
+<text y="-84" opacity="0.26">シ</text>
+<text y="-98" opacity="0.21">7</text>
+</g></g>
+<g transform="translate(314 0)" opacity="0.14"><g class="drop" transform="translate(0 306)" style="animation-duration:7.96s;animation-delay:-7.24s">
+<text y="0" opacity="1.00">テ</text>
+<text y="-14" opacity="0.80">ユ</text>
+<text y="-28" opacity="0.64">リ</text>
+<text y="-42" opacity="0.51">ヨ</text>
+<text y="-56" opacity="0.41">テ</text>
+<text y="-70" opacity="0.33">ア</text>
+<text y="-84" opacity="0.26">9</text>
+<text y="-98" opacity="0.21">リ</text>
+</g></g>
+<g transform="translate(330 0)" opacity="0.13"><g class="drop" transform="translate(0 -11)" style="animation-duration:5.08s;animation-delay:-0.07s">
+<text y="0" opacity="1.00">ロ</text>
+<text y="-14" opacity="0.80">0</text>
+<text y="-28" opacity="0.64">ナ</text>
+<text y="-42" opacity="0.51">1</text>
+<text y="-56" opacity="0.41">ネ</text>
+<text y="-70" opacity="0.33">ネ</text>
+<text y="-84" opacity="0.26">イ</text>
+<text y="-98" opacity="0.21">キ</text>
+</g></g>
+<g transform="translate(346 0)" opacity="0.15"><g class="drop" transform="translate(0 36)" style="animation-duration:8.30s;animation-delay:-1.22s">
+<text y="0" opacity="1.00">ヨ</text>
+<text y="-14" opacity="0.80">7</text>
+<text y="-28" opacity="0.64">サ</text>
+<text y="-42" opacity="0.51">3</text>
+<text y="-56" opacity="0.41">フ</text>
+<text y="-70" opacity="0.33">ロ</text>
+<text y="-84" opacity="0.26">ヨ</text>
+<text y="-98" opacity="0.21">ツ</text>
+</g></g>
+<g transform="translate(362 0)" opacity="0.18"><g class="drop" transform="translate(0 277)" style="animation-duration:7.09s;animation-delay:-5.87s">
+<text y="0" opacity="1.00">ア</text>
+<text y="-14" opacity="0.80">コ</text>
+<text y="-28" opacity="0.64">0</text>
+<text y="-42" opacity="0.51">サ</text>
+<text y="-56" opacity="0.41">オ</text>
+<text y="-70" opacity="0.33">ヘ</text>
+<text y="-84" opacity="0.26">ヨ</text>
+<text y="-98" opacity="0.21">フ</text>
+</g></g>
+<g transform="translate(378 0)" opacity="0.12"><g class="drop" transform="translate(0 118)" style="animation-duration:8.11s;animation-delay:-3.07s">
+<text y="0" opacity="1.00">ミ</text>
+<text y="-14" opacity="0.80">4</text>
+<text y="-28" opacity="0.64">ヨ</text>
+<text y="-42" opacity="0.51">0</text>
+<text y="-56" opacity="0.41">ヘ</text>
+<text y="-70" opacity="0.33">7</text>
+<text y="-84" opacity="0.26">7</text>
+<text y="-98" opacity="0.21">フ</text>
+</g></g>
+<g transform="translate(394 0)" opacity="0.16"><g class="drop" transform="translate(0 246)" style="animation-duration:9.97s;animation-delay:-7.38s">
+<text y="0" opacity="1.00">9</text>
+<text y="-14" opacity="0.80">リ</text>
+<text y="-28" opacity="0.64">イ</text>
+<text y="-42" opacity="0.51">ヨ</text>
+<text y="-56" opacity="0.41">0</text>
+<text y="-70" opacity="0.33">ネ</text>
+<text y="-84" opacity="0.26">シ</text>
+<text y="-98" opacity="0.21">ネ</text>
+</g></g>
+<g transform="translate(410 0)" opacity="0.20"><g class="drop" transform="translate(0 202)" style="animation-duration:8.94s;animation-delay:-5.51s">
+<text y="0" opacity="1.00">ヘ</text>
+<text y="-14" opacity="0.80">1</text>
+<text y="-28" opacity="0.64">ウ</text>
+<text y="-42" opacity="0.51">ユ</text>
+<text y="-56" opacity="0.41">イ</text>
+<text y="-70" opacity="0.33">ツ</text>
+<text y="-84" opacity="0.26">ミ</text>
+<text y="-98" opacity="0.21">ア</text>
+</g></g>
+<g transform="translate(426 0)" opacity="0.21"><g class="drop" transform="translate(0 267)" style="animation-duration:6.76s;animation-delay:-5.41s">
+<text y="0" opacity="1.00">イ</text>
+<text y="-14" opacity="0.80">タ</text>
+<text y="-28" opacity="0.64">7</text>
+<text y="-42" opacity="0.51">サ</text>
+<text y="-56" opacity="0.41">7</text>
+<text y="-70" opacity="0.33">ナ</text>
+<text y="-84" opacity="0.26">サ</text>
+<text y="-98" opacity="0.21">ウ</text>
+</g></g>
+<g transform="translate(442 0)" opacity="0.17"><g class="drop" transform="translate(0 180)" style="animation-duration:8.02s;animation-delay:-4.44s">
+<text y="0" opacity="1.00">テ</text>
+<text y="-14" opacity="0.80">コ</text>
+<text y="-28" opacity="0.64">フ</text>
+<text y="-42" opacity="0.51">ヨ</text>
+<text y="-56" opacity="0.41">シ</text>
+<text y="-70" opacity="0.33">ツ</text>
+<text y="-84" opacity="0.26">ウ</text>
+<text y="-98" opacity="0.21">ロ</text>
+</g></g>
+<g transform="translate(458 0)" opacity="0.20"><g class="drop" transform="translate(0 276)" style="animation-duration:5.40s;animation-delay:-4.45s">
+<text y="0" opacity="1.00">テ</text>
+<text y="-14" opacity="0.80">ト</text>
+<text y="-28" opacity="0.64">カ</text>
+<text y="-42" opacity="0.51">ウ</text>
+<text y="-56" opacity="0.41">ネ</text>
+<text y="-70" opacity="0.33">イ</text>
+<text y="-84" opacity="0.26">7</text>
+<text y="-98" opacity="0.21">ア</text>
+</g></g>
+<g transform="translate(474 0)" opacity="0.14"><g class="drop" transform="translate(0 77)" style="animation-duration:8.46s;animation-delay:-2.22s">
+<text y="0" opacity="1.00">ロ</text>
+<text y="-14" opacity="0.80">ヘ</text>
+<text y="-28" opacity="0.64">リ</text>
+<text y="-42" opacity="0.51">ネ</text>
+<text y="-56" opacity="0.41">カ</text>
+<text y="-70" opacity="0.33">0</text>
+<text y="-84" opacity="0.26">ウ</text>
+<text y="-98" opacity="0.21">ハ</text>
+</g></g>
+<g transform="translate(490 0)" opacity="0.22"><g class="drop" transform="translate(0 170)" style="animation-duration:7.80s;animation-delay:-4.10s">
+<text y="0" opacity="1.00">カ</text>
+<text y="-14" opacity="0.80">サ</text>
+<text y="-28" opacity="0.64">フ</text>
+<text y="-42" opacity="0.51">カ</text>
+<text y="-56" opacity="0.41">1</text>
+<text y="-70" opacity="0.33">ナ</text>
+<text y="-84" opacity="0.26">ハ</text>
+<text y="-98" opacity="0.21">コ</text>
+</g></g>
+<g transform="translate(506 0)" opacity="0.09"><g class="drop" transform="translate(0 149)" style="animation-duration:6.49s;animation-delay:-3.02s">
+<text y="0" opacity="1.00">ミ</text>
+<text y="-14" opacity="0.80">ヨ</text>
+<text y="-28" opacity="0.64">カ</text>
+<text y="-42" opacity="0.51">ユ</text>
+<text y="-56" opacity="0.41">キ</text>
+<text y="-70" opacity="0.33">4</text>
+<text y="-84" opacity="0.26">ヘ</text>
+<text y="-98" opacity="0.21">ミ</text>
+</g></g>
+<g transform="translate(522 0)" opacity="0.09"><g class="drop" transform="translate(0 198)" style="animation-duration:6.88s;animation-delay:-4.16s">
+<text y="0" opacity="1.00">ミ</text>
+<text y="-14" opacity="0.80">ミ</text>
+<text y="-28" opacity="0.64">ハ</text>
+<text y="-42" opacity="0.51">シ</text>
+<text y="-56" opacity="0.41">3</text>
+<text y="-70" opacity="0.33">リ</text>
+<text y="-84" opacity="0.26">1</text>
+<text y="-98" opacity="0.21">ヨ</text>
+</g></g>
+<g transform="translate(538 0)" opacity="0.18"><g class="drop" transform="translate(0 104)" style="animation-duration:9.23s;animation-delay:-3.13s">
+<text y="0" opacity="1.00">9</text>
+<text y="-14" opacity="0.80">ト</text>
+<text y="-28" opacity="0.64">ユ</text>
+<text y="-42" opacity="0.51">ウ</text>
+<text y="-56" opacity="0.41">9</text>
+<text y="-70" opacity="0.33">ウ</text>
+<text y="-84" opacity="0.26">ロ</text>
+<text y="-98" opacity="0.21">1</text>
+</g></g>
+<g transform="translate(554 0)" opacity="0.13"><g class="drop" transform="translate(0 33)" style="animation-duration:8.10s;animation-delay:-1.12s">
+<text y="0" opacity="1.00">7</text>
+<text y="-14" opacity="0.80">ユ</text>
+<text y="-28" opacity="0.64">フ</text>
+<text y="-42" opacity="0.51">オ</text>
+<text y="-56" opacity="0.41">ナ</text>
+<text y="-70" opacity="0.33">ウ</text>
+<text y="-84" opacity="0.26">キ</text>
+<text y="-98" opacity="0.21">4</text>
+</g></g>
+<g transform="translate(570 0)" opacity="0.19"><g class="drop" transform="translate(0 256)" style="animation-duration:6.57s;animation-delay:-5.05s">
+<text y="0" opacity="1.00">ヨ</text>
+<text y="-14" opacity="0.80">4</text>
+<text y="-28" opacity="0.64">キ</text>
+<text y="-42" opacity="0.51">ツ</text>
+<text y="-56" opacity="0.41">9</text>
+<text y="-70" opacity="0.33">ト</text>
+<text y="-84" opacity="0.26">1</text>
+<text y="-98" opacity="0.21">ト</text>
+</g></g>
+<g transform="translate(586 0)" opacity="0.22"><g class="drop" transform="translate(0 82)" style="animation-duration:5.96s;animation-delay:-1.65s">
+<text y="0" opacity="1.00">1</text>
+<text y="-14" opacity="0.80">テ</text>
+<text y="-28" opacity="0.64">フ</text>
+<text y="-42" opacity="0.51">テ</text>
+<text y="-56" opacity="0.41">コ</text>
+<text y="-70" opacity="0.33">リ</text>
+<text y="-84" opacity="0.26">テ</text>
+<text y="-98" opacity="0.21">ナ</text>
+</g></g>
+<g transform="translate(602 0)" opacity="0.12"><g class="drop" transform="translate(0 320)" style="animation-duration:6.64s;animation-delay:-6.30s">
+<text y="0" opacity="1.00">シ</text>
+<text y="-14" opacity="0.80">ア</text>
+<text y="-28" opacity="0.64">キ</text>
+<text y="-42" opacity="0.51">ツ</text>
+<text y="-56" opacity="0.41">7</text>
+<text y="-70" opacity="0.33">ロ</text>
+<text y="-84" opacity="0.26">ナ</text>
+<text y="-98" opacity="0.21">ハ</text>
+</g></g>
+<g transform="translate(618 0)" opacity="0.20"><g class="drop" transform="translate(0 260)" style="animation-duration:8.09s;animation-delay:-6.30s">
+<text y="0" opacity="1.00">フ</text>
+<text y="-14" opacity="0.80">ヨ</text>
+<text y="-28" opacity="0.64">カ</text>
+<text y="-42" opacity="0.51">ユ</text>
+<text y="-56" opacity="0.41">7</text>
+<text y="-70" opacity="0.33">3</text>
+<text y="-84" opacity="0.26">ネ</text>
+<text y="-98" opacity="0.21">タ</text>
+</g></g>
+<g transform="translate(634 0)" opacity="0.14"><g class="drop" transform="translate(0 113)" style="animation-duration:5.18s;animation-delay:-1.89s">
+<text y="0" opacity="1.00">シ</text>
+<text y="-14" opacity="0.80">ウ</text>
+<text y="-28" opacity="0.64">0</text>
+<text y="-42" opacity="0.51">オ</text>
+<text y="-56" opacity="0.41">イ</text>
+<text y="-70" opacity="0.33">4</text>
+<text y="-84" opacity="0.26">ア</text>
+<text y="-98" opacity="0.21">カ</text>
+</g></g>
+<g transform="translate(650 0)" opacity="0.10"><g class="drop" transform="translate(0 222)" style="animation-duration:6.79s;animation-delay:-4.56s">
+<text y="0" opacity="1.00">ユ</text>
+<text y="-14" opacity="0.80">リ</text>
+<text y="-28" opacity="0.64">コ</text>
+<text y="-42" opacity="0.51">ハ</text>
+<text y="-56" opacity="0.41">1</text>
+<text y="-70" opacity="0.33">コ</text>
+<text y="-84" opacity="0.26">ロ</text>
+<text y="-98" opacity="0.21">シ</text>
+</g></g>
+<g transform="translate(666 0)" opacity="0.16"><g class="drop" transform="translate(0 15)" style="animation-duration:9.34s;animation-delay:-0.82s">
+<text y="0" opacity="1.00">コ</text>
+<text y="-14" opacity="0.80">ユ</text>
+<text y="-28" opacity="0.64">サ</text>
+<text y="-42" opacity="0.51">3</text>
+<text y="-56" opacity="0.41">ハ</text>
+<text y="-70" opacity="0.33">ト</text>
+<text y="-84" opacity="0.26">ウ</text>
+<text y="-98" opacity="0.21">イ</text>
+</g></g>
+<g transform="translate(682 0)" opacity="0.21"><g class="drop" transform="translate(0 2)" style="animation-duration:8.78s;animation-delay:-0.45s">
+<text y="0" opacity="1.00">ミ</text>
+<text y="-14" opacity="0.80">シ</text>
+<text y="-28" opacity="0.64">ネ</text>
+<text y="-42" opacity="0.51">フ</text>
+<text y="-56" opacity="0.41">ミ</text>
+<text y="-70" opacity="0.33">ヘ</text>
+<text y="-84" opacity="0.26">ネ</text>
+<text y="-98" opacity="0.21">0</text>
+</g></g>
+<g transform="translate(698 0)" opacity="0.18"><g class="drop" transform="translate(0 130)" style="animation-duration:6.82s;animation-delay:-2.81s">
+<text y="0" opacity="1.00">ヘ</text>
+<text y="-14" opacity="0.80">ウ</text>
+<text y="-28" opacity="0.64">7</text>
+<text y="-42" opacity="0.51">4</text>
+<text y="-56" opacity="0.41">サ</text>
+<text y="-70" opacity="0.33">ナ</text>
+<text y="-84" opacity="0.26">キ</text>
+<text y="-98" opacity="0.21">オ</text>
+</g></g>
+<g transform="translate(714 0)" opacity="0.16"><g class="drop" transform="translate(0 40)" style="animation-duration:5.50s;animation-delay:-0.87s">
+<text y="0" opacity="1.00">シ</text>
+<text y="-14" opacity="0.80">ナ</text>
+<text y="-28" opacity="0.64">ハ</text>
+<text y="-42" opacity="0.51">シ</text>
+<text y="-56" opacity="0.41">リ</text>
+<text y="-70" opacity="0.33">7</text>
+<text y="-84" opacity="0.26">ロ</text>
+<text y="-98" opacity="0.21">テ</text>
+</g></g>
+<g transform="translate(730 0)" opacity="0.16"><g class="drop" transform="translate(0 242)" style="animation-duration:5.55s;animation-delay:-4.04s">
+<text y="0" opacity="1.00">ネ</text>
+<text y="-14" opacity="0.80">ハ</text>
+<text y="-28" opacity="0.64">ト</text>
+<text y="-42" opacity="0.51">キ</text>
+<text y="-56" opacity="0.41">ネ</text>
+<text y="-70" opacity="0.33">ナ</text>
+<text y="-84" opacity="0.26">ア</text>
+<text y="-98" opacity="0.21">シ</text>
+</g></g>
+<g transform="translate(746 0)" opacity="0.19"><g class="drop" transform="translate(0 314)" style="animation-duration:5.96s;animation-delay:-5.56s">
+<text y="0" opacity="1.00">カ</text>
+<text y="-14" opacity="0.80">ヘ</text>
+<text y="-28" opacity="0.64">リ</text>
+<text y="-42" opacity="0.51">シ</text>
+<text y="-56" opacity="0.41">3</text>
+<text y="-70" opacity="0.33">ウ</text>
+<text y="-84" opacity="0.26">キ</text>
+<text y="-98" opacity="0.21">ヨ</text>
+</g></g>
+<g transform="translate(762 0)" opacity="0.11"><g class="drop" transform="translate(0 55)" style="animation-duration:6.97s;animation-delay:-1.40s">
+<text y="0" opacity="1.00">ト</text>
+<text y="-14" opacity="0.80">1</text>
+<text y="-28" opacity="0.64">ヨ</text>
+<text y="-42" opacity="0.51">1</text>
+<text y="-56" opacity="0.41">キ</text>
+<text y="-70" opacity="0.33">ツ</text>
+<text y="-84" opacity="0.26">ウ</text>
+<text y="-98" opacity="0.21">シ</text>
+</g></g>
+<g transform="translate(778 0)" opacity="0.12"><g class="drop" transform="translate(0 187)" style="animation-duration:9.88s;animation-delay:-5.66s">
+<text y="0" opacity="1.00">シ</text>
+<text y="-14" opacity="0.80">1</text>
+<text y="-28" opacity="0.64">オ</text>
+<text y="-42" opacity="0.51">ナ</text>
+<text y="-56" opacity="0.41">7</text>
+<text y="-70" opacity="0.33">ハ</text>
+<text y="-84" opacity="0.26">カ</text>
+<text y="-98" opacity="0.21">ミ</text>
+</g></g>
+<g transform="translate(794 0)" opacity="0.13"><g class="drop" transform="translate(0 82)" style="animation-duration:9.61s;animation-delay:-2.66s">
+<text y="0" opacity="1.00">コ</text>
+<text y="-14" opacity="0.80">1</text>
+<text y="-28" opacity="0.64">ミ</text>
+<text y="-42" opacity="0.51">7</text>
+<text y="-56" opacity="0.41">シ</text>
+<text y="-70" opacity="0.33">イ</text>
+<text y="-84" opacity="0.26">ロ</text>
+<text y="-98" opacity="0.21">シ</text>
+</g></g>
+<g transform="translate(810 0)" opacity="0.17"><g class="drop" transform="translate(0 48)" style="animation-duration:8.78s;animation-delay:-1.59s">
+<text y="0" opacity="1.00">コ</text>
+<text y="-14" opacity="0.80">ウ</text>
+<text y="-28" opacity="0.64">4</text>
+<text y="-42" opacity="0.51">タ</text>
+<text y="-56" opacity="0.41">9</text>
+<text y="-70" opacity="0.33">フ</text>
+<text y="-84" opacity="0.26">1</text>
+<text y="-98" opacity="0.21">リ</text>
+</g></g>
+<g transform="translate(826 0)" opacity="0.17"><g class="drop" transform="translate(0 -4)" style="animation-duration:5.62s;animation-delay:-0.19s">
+<text y="0" opacity="1.00">フ</text>
+<text y="-14" opacity="0.80">サ</text>
+<text y="-28" opacity="0.64">ミ</text>
+<text y="-42" opacity="0.51">ト</text>
+<text y="-56" opacity="0.41">0</text>
+<text y="-70" opacity="0.33">1</text>
+<text y="-84" opacity="0.26">シ</text>
+<text y="-98" opacity="0.21">ウ</text>
+</g></g>
+<g transform="translate(842 0)" opacity="0.21"><g class="drop" transform="translate(0 79)" style="animation-duration:9.22s;animation-delay:-2.48s">
+<text y="0" opacity="1.00">フ</text>
+<text y="-14" opacity="0.80">フ</text>
+<text y="-28" opacity="0.64">ツ</text>
+<text y="-42" opacity="0.51">フ</text>
+<text y="-56" opacity="0.41">9</text>
+<text y="-70" opacity="0.33">ヘ</text>
+<text y="-84" opacity="0.26">0</text>
+<text y="-98" opacity="0.21">0</text>
+</g></g>
+<g transform="translate(858 0)" opacity="0.20"><g class="drop" transform="translate(0 42)" style="animation-duration:6.30s;animation-delay:-1.03s">
+<text y="0" opacity="1.00">ヘ</text>
+<text y="-14" opacity="0.80">0</text>
+<text y="-28" opacity="0.64">リ</text>
+<text y="-42" opacity="0.51">サ</text>
+<text y="-56" opacity="0.41">タ</text>
+<text y="-70" opacity="0.33">3</text>
+<text y="-84" opacity="0.26">シ</text>
+<text y="-98" opacity="0.21">4</text>
+</g></g>
+<g transform="translate(874 0)" opacity="0.38"><g class="drop" transform="translate(0 86)" style="animation-duration:9.45s;animation-delay:-2.72s">
+<text y="0" opacity="1.00">ヨ</text>
+<text y="-14" opacity="0.80">1</text>
+<text y="-28" opacity="0.64">コ</text>
+<text y="-42" opacity="0.51">フ</text>
+<text y="-56" opacity="0.41">ロ</text>
+<text y="-70" opacity="0.33">ナ</text>
+<text y="-84" opacity="0.26">ヨ</text>
+<text y="-98" opacity="0.21">ロ</text>
+</g></g>
+<g transform="translate(890 0)" opacity="0.38"><g class="drop" transform="translate(0 122)" style="animation-duration:8.87s;animation-delay:-3.46s">
+<text y="0" opacity="1.00">ネ</text>
+<text y="-14" opacity="0.80">1</text>
+<text y="-28" opacity="0.64">ア</text>
+<text y="-42" opacity="0.51">ユ</text>
+<text y="-56" opacity="0.41">カ</text>
+<text y="-70" opacity="0.33">1</text>
+<text y="-84" opacity="0.26">サ</text>
+<text y="-98" opacity="0.21">キ</text>
+</g></g>
+</g>
+<rect width="900" height="210" fill="url(#scan)"/></g>
+<rect x=".7" y=".7" width="898.6" height="208.6" rx="17.3" stroke="#168946" stroke-opacity=".54" fill="none"/>
+<g font-family="Menlo,Consolas,monospace" text-anchor="middle" fill="#d1ffde">
+<path d="M450 30V180" stroke="#176b3b"/>
 <g transform="translate(450 105)">
-<circle r="34" fill="#162441" stroke="#475b80" stroke-width="2"/>
-<path fill="#ff996a" d="M0-23C4-10 19-7 16 7A17 17 0 0 1-16 7Q-19 0-10-11L-9-2Q0-10 0-23Z"/>
-<path fill="#ffdc8d" d="M0-5Q13 9 5 16Q0 20-6 16Q-12 10 0-5Z"/>
+<circle r="34" fill="#002818" stroke="#21aa5c" stroke-width="2"/>
+<path fill="#1ef974" d="M0-23C4-10 19-7 16 7A17 17 0 0 1-16 7Q-19 0-10-11L-9-2Q0-10 0-23Z"/>
+<path fill="#d5ffe5" d="M0-5Q13 9 5 16Q0 20-6 16Q-12 10 0-5Z"/>
 </g>
 <text x="225" y="49" font-size="25">Current streak</text>
-<text x="225" y="119" font-size="54" font-weight="bold" fill="#66e3c4">1 day</text>
-<text x="225" y="168" font-size="22" fill="#c2cee8">Dec 16, 2026</text>
+<text x="225" y="119" font-size="54" font-weight="bold" fill="#39ff82">1 day</text>
+<text x="225" y="168" font-size="20" fill="#a1d8b7">Dec 16, 2026</text>
 <text x="675" y="49" font-size="25">Longest streak</text>
-<text x="675" y="119" font-size="54" font-weight="bold" fill="#ffd190">1 day</text>
-<text x="675" y="168" font-size="22" fill="#c2cee8">May 07, 2022</text>
+<text x="675" y="119" font-size="54" font-weight="bold" fill="#b4ffcb">1 day</text>
+<text x="675" y="168" font-size="20" fill="#a1d8b7">May 07, 2022</text>
 </g></svg>
