@@ -17,25 +17,15 @@
 </p>
 
 <p align="center">
+  <a href="https://www.khalidazzam.com/"><img src="./website.svg" alt="Website"></a>
+  <a href="https://linktr.ee/khaliidazzam"><img src="./linktree.svg" alt="Linktree"></a>
   <a href="https://www.linkedin.com/in/khaliidazzam/"><img src="./linkedin.svg" alt="LinkedIn"></a>
-  <a href="https://github.com/khaliidazzam?tab=repositories"><img src="./github.svg" alt="GitHub repositories"></a>
-  <a href="https://example.com/"><img src="./website.svg" alt="Website"></a>
-  <a href="mailto:hello@example.com"><img src="./email.svg" alt="Email"></a>
 </p>
 
 <p align="center">
-  <a href="https://www.facebook.com/"><img src="./facebook.svg" alt="Facebook"></a>
-  <a href="https://www.instagram.com/"><img src="./instagram.svg" alt="Instagram"></a>
-  <a href="https://x.com/"><img src="./x.svg" alt="X"></a>
-  <a href="https://www.threads.com/"><img src="./threads.svg" alt="Threads"></a>
-  <a href="https://linktr.ee/"><img src="./linktree.svg" alt="Linktree"></a>
-</p>
-
-<p align="center">
-  <a href="https://www.youtube.com/"><img src="./youtube.svg" alt="YouTube"></a>
-  <a href="https://www.tiktok.com/"><img src="./tiktok.svg" alt="TikTok"></a>
-  <a href="https://www.behance.net/"><img src="./behance.svg" alt="Behance"></a>
-  <a href="https://dribbble.com/"><img src="./dribbble.svg" alt="Dribbble"></a>
+  <a href="mailto:khalidazzam015@gmail.com"><img src="./email.svg" alt="Email"></a>
+  <a href="https://t.me/khaliidazzam"><img src="./telegram.svg" alt="Telegram"></a>
+  <a href="https://wa.me/khaliidazzam"><img src="./whatsapp.svg" alt="WhatsApp"></a>
 </p>
 
 <h2 align="center">🧰 Tech stack</h2>
