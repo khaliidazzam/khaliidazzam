@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="152" viewBox="0 0 900 152">
-<title>Hi, I'm Khalid Azzam · Software Engineer · Creative Director</title>
+<title>Hi, I'm Khalid Azzam · Software Engineer · Creative Director · Digital Creator</title>
 <defs>
 <clipPath id="screen"><rect width="900" height="152" rx="18"/></clipPath>
 <linearGradient id="shade"><stop stop-color="#000a05" stop-opacity=".72"/><stop offset=".48" stop-color="#000905" stop-opacity=".86"/><stop offset=".84" stop-color="#000905" stop-opacity="0"/></linearGradient>
@@ -15,23 +15,29 @@
 .cursor{animation:blink .85s steps(1) infinite}
 .other{display:inline}
 @keyframes type0{
- 0%,0.5000%{transform:translateX(0);animation-timing-function:steps(20)}
- 13.0000%,26.0000%{transform:translateX(480px);animation-timing-function:steps(20)}
- 32.0000%,100%{transform:translateX(0)}
+ 0%,0.3750%{transform:translateX(0);animation-timing-function:steps(20)}
+ 9.7500%,19.5000%{transform:translateX(480px);animation-timing-function:steps(20)}
+ 24.0000%,100%{transform:translateX(0)}
 }
-.move0{animation:type0 13.5s linear infinite}
+.move0{animation:type0 18s linear infinite}
 @keyframes type1{
- 0%,33.8333%{transform:translateX(0);animation-timing-function:steps(17)}
- 46.3333%,59.3333%{transform:translateX(408px);animation-timing-function:steps(17)}
- 65.3333%,100%{transform:translateX(0)}
+ 0%,25.3750%{transform:translateX(0);animation-timing-function:steps(17)}
+ 34.7500%,44.5000%{transform:translateX(408px);animation-timing-function:steps(17)}
+ 49.0000%,100%{transform:translateX(0)}
 }
-.move1{animation:type1 13.5s linear infinite}
+.move1{animation:type1 18s linear infinite}
 @keyframes type2{
- 0%,67.1667%{transform:translateX(0);animation-timing-function:steps(17)}
- 79.6667%,92.6667%{transform:translateX(408px);animation-timing-function:steps(17)}
- 98.6667%,100%{transform:translateX(0)}
+ 0%,50.3750%{transform:translateX(0);animation-timing-function:steps(17)}
+ 59.7500%,69.5000%{transform:translateX(408px);animation-timing-function:steps(17)}
+ 74.0000%,100%{transform:translateX(0)}
 }
-.move2{animation:type2 13.5s linear infinite}
+.move2{animation:type2 18s linear infinite}
+@keyframes type3{
+ 0%,75.3750%{transform:translateX(0);animation-timing-function:steps(15)}
+ 84.7500%,94.5000%{transform:translateX(360px);animation-timing-function:steps(15)}
+ 99.0000%,100%{transform:translateX(0)}
+}
+.move3{animation:type3 18s linear infinite}
 }
 </style>
 <g clip-path="url(#screen)">
@@ -124,7 +130,14 @@
 <use href="#word2" filter="url(#halo)" opacity=".42"/>
 </g>
 </g>
-<g class="move0" transform="translate(480 0)"><g class="move1"><g class="move2"><rect class="cursor" x="3" y="71" width="5" height="39" fill="#37ff79"/></g></g></g>
+<g class="other">
+<clipPath id="reveal3"><rect class="move3" x="-500" width="500" height="152" transform="translate(480 0)"/></clipPath>
+<g clip-path="url(#reveal3)">
+<text id="word3" y="104" textLength="360" lengthAdjust="spacingAndGlyphs">Digital Creator</text>
+<use href="#word3" filter="url(#halo)" opacity=".42"/>
+</g>
+</g>
+<g class="move0" transform="translate(480 0)"><g class="move1"><g class="move2"><g class="move3"><rect class="cursor" x="3" y="71" width="5" height="39" fill="#37ff79"/></g></g></g></g>
 </g></g>
 <rect x=".7" y=".7" width="898.6" height="150.6" rx="17.3" stroke="#168946" stroke-opacity=".54" fill="none"/>
 </svg>
