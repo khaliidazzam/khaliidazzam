@@ -29,23 +29,19 @@ I built a browser app for adding products, editing prices, and searching by name
 ### GitHub stats
 
 <p align="center">
-  <img src="./trophies.svg?v=matrix1" alt="Custom milestone trophies for years on GitHub, contributions, languages and original public repositories" width="100%">
+  <img src="./trophies.svg?v=arcade1" alt="Custom milestone trophies for years on GitHub, contributions, languages and original public repositories" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://github.com/khaliidazzam#year-list-container"><img src="./stats.svg?v=matrix1" alt="Contributions and commits over the past year, current public repository count, and weekly activity" width="100%"></a>
+  <a href="https://github.com/khaliidazzam#year-list-container"><img src="./stats.svg?v=arcade1" alt="Contributions and commits over the past year, current public repository count, and weekly activity" width="100%"></a>
 </p>
 
 <p align="center">
-  <img src="./streak.svg?v=matrix1" alt="Current and longest GitHub contribution streaks" width="100%">
+  <img src="./languages.svg?v=arcade1" alt="Most used languages by code size across my public repositories, excluding forks" width="100%">
 </p>
 
 <p align="center">
-  <img src="./languages.svg?v=matrix1" alt="Most used languages by code size across my public repositories, excluding forks" width="100%">
-</p>
-
-<p align="center">
-  <img src="./snake.svg?v=matrix1" alt="A snake collecting contributions from my GitHub calendar over the past year" width="100%">
+  <img src="./snake.svg?v=arcade1" alt="Arcade contribution snake with current and longest streaks" width="100%">
 </p>
 
 ## 💬 Reach Out

@@ -24,53 +24,9 @@ metrics = [(calendar["totalContributions"], "Contributions"),
            (user["repositories"]["totalCount"], "Public repos")]
 
 
-def matrix_card(title, height):
-    """Keep the animated backdrop deterministic across daily refreshes."""
-    from random import Random
-    rng = Random(title)
-    layers = [f'<svg xmlns="http://www.w3.org/2000/svg" width="900" height="{height}" viewBox="0 0 900 {height}">',
-              f'<title>{title}</title>',
-              f'<clipPath id="screen"><rect width="900" height="{height}" rx="18"/></clipPath>',
-              '<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0H4" stroke="#59ffa2" opacity=".06"/></pattern>',
-              f'<style>@keyframes rain{{from{{transform:translateY(-16px)}}to{{transform:translateY({height+128}px)}}}}@media (prefers-reduced-motion:no-preference){{.drop{{animation:rain linear infinite}}}}</style>',
-              '<g clip-path="url(#screen)">',
-              f'<rect width="900" height="{height}" fill="#000a05"/>',
-              '<g font-family="monospace" font-size="12" text-anchor="middle" fill="#22ff73">']
-    for x in range(10, 900, 16):
-        duration = rng.uniform(5, 10)
-        y = rng.randrange(height + 144)
-        opacity = rng.uniform(.08, .22) if 32 < x < 868 else .38
-        layers.append(f'<g transform="translate({x} 0)" opacity="{opacity:.2f}"><g class="drop" transform="translate(0 {y-16})" style="animation-duration:{duration:.2f}s;animation-delay:-{duration*y/(height+144):.2f}s">')
-        for j in range(8):
-            glyph = rng.choice("01アカキサナトミハロテネシリイユフヨタヘツオウコ3479")
-            layers.append(f'<text y="{-14*j}" opacity="{.8**j:.2f}">{glyph}</text>')
-        layers.append('</g></g>')
-    layers.extend(['</g>', f'<rect width="900" height="{height}" fill="url(#scan)"/></g>',
-                   f'<rect x=".7" y=".7" width="898.6" height="{height-1.4:.1f}" rx="17.3" stroke="#168946" stroke-opacity=".54" fill="none"/>'])
-    return layers
-
-
-svg = matrix_card("GitHub activity for Khalid Azzam", 246)
-svg.append("""<g font-family="Menlo,Consolas,monospace" text-anchor="middle" fill="#d1ffde">
-<path d="M300 30v86M600 30v86" stroke="#176b3b"/>
-""")
-for i, (value, label) in enumerate(metrics):
-    x = i * 300 + 150
-    color = ["#39ff82", "#8fffb4", "#b4ffcb"][i]
-    svg.append(f'<text x="{x}" y="72" font-size="54" font-weight="bold" fill="{color}">{value:,}</text>')
-    svg.append(f'<text x="{x}" y="110" font-size="25">{label}</text>')
-svg.append('<text x="34" y="163" text-anchor="start" font-size="18" fill="#a1d8b7">Weekly contributions · past year</text>')
-svg.append('<text x="866" y="163" text-anchor="end" font-size="18" fill="#a1d8b7">This week →</text></g>')
-step = 836 / len(counts)
-for i, n in enumerate(counts):
-    height = 6 + 42 * (n / max(1, max(counts))) ** 0.5
-    color = "#39ff82" if n else "#236443"
-    svg.append(f'<rect x="{34+i*step:.2f}" y="{220-height:.2f}" width="{step-4:.2f}" height="{height:.2f}" rx="3" fill="{color}"/>')
-Path("stats.svg").write_text("\n".join(svg + ["</svg>", ""]))
-
 from collections import Counter
 from html import escape
-from math import sin
+from graphics import arcade, languages, statistics, trophies
 
 def api(path):
     return json.loads(subprocess.check_output(["gh", "api", path]))
@@ -91,80 +47,7 @@ def card(title, height):
             f'<title>{title}</title>', '<defs><linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#101828"/><stop offset="1" stop-color="#20345a"/></linearGradient></defs>',
             f'<rect width="900" height="{height}" rx="18" fill="url(#bg)"/>']
 
-parts = totals.most_common()
-if len(parts) > 6:
-    parts = parts[:5] + [("Other", sum(n for _, n in parts[5:]))]
-palette = ['#39ff63','#19cfa0','#c3ffab','#39ff82','#84eb52','#81ffde']
-colors = dict(zip(['JavaScript','CSS','HTML'],palette))
-rows = max(1,(len(parts)+2)//3)
-lang = matrix_card("Most used languages", 134+54*rows)
-lang.append('<g font-family="Menlo,Consolas,monospace" fill="#d1ffde"><text x="34" y="49" font-size="30" font-weight="bold">Most used languages</text><text x="866" y="47" text-anchor="end" fill="#a1d8b7" font-size="18">Public code by bytes · forks excluded</text>')
-lang.append('<clipPath id="bar"><rect x="34" y="78" width="832" height="20" rx="10"/></clipPath>')
-offset = 34
-for i,(name,n) in enumerate(parts):
-    share = n/sum(totals.values())
-    color = colors.get(name, palette[(i+3)%6])
-    x,y = 44+280*(i%3), 143+54*(i//3)
-    lang.append(f'<rect clip-path="url(#bar)" x="{offset}" y="78" width="{832*share}" height="20" fill="{color}"/>')
-    offset += 832*share
-    label = escape(name if len(name)<=12 else name[:11]+"…")
-    lang.append(f'<circle cx="{x}" cy="{y}" r="8" fill="{color}"/><text x="{x+18}" y="{y+8}" font-size="22">{label}</text><text x="{x+239}" y="{y+8}" text-anchor="end" font-size="23" font-weight="bold" fill="{color}">{share:.1%}</text>')
-if not parts:
-    lang.append('<text x="34" y="146" font-size="22">No public language data yet</text>')
-Path("languages.svg").write_text("\n".join(lang+["</g></svg>",""]))
-
 weeks = calendar["weeks"]
-food = {(x,d["weekday"]):d["contributionCount"] for x,w in enumerate(weeks)
-        for d in w["contributionDays"] if d["contributionCount"]}
-# Sweep each week once, visiting every active weekday before moving right.
-route = []
-y = 3
-for x in range(-10,len(weeks)+11):
-    route.append((x,y))
-    targets = [r for r in range(7) if (x,r) in food]
-    if not targets:
-        targets = [round(3+2*sin(x*.39))]
-    if abs(targets[-1]-y)<abs(targets[0]-y):
-        targets.reverse()
-    for target in targets:
-        while y!=target:
-            y += 1 if target>y else -1
-            route.append((x,y))
-assert food.keys() <= set(route)
-step = 840/len(weeks)
-def point(x,y):
-    return (30+step*(x+.5),28+16*y)
-duration = len(route)*.117
-styles = ['@keyframes crawl {']
-for i,pos in enumerate(route):
-    a,b = point(*pos)
-    styles.append(f'{100*i/(len(route)-1):.3f}%{{transform:translate({a:.2f}px,{b}px)}}')
-styles += ['}',f'.body{{animation:crawl {duration:.3f}s linear infinite backwards}}']
-snake = matrix_card("Contribution snake · past year",152)
-for x,w in enumerate(weeks):
-    for d in w["contributionDays"]:
-        pos = x,d["weekday"]
-        a,b = point(*pos)
-        color = '#103d26'
-        cls = ''
-        if pos in food:
-            color = ['#1ac46b','#58f28c','#93ff99','#effff0'][min(3,food[pos]-1)]
-            i = route.index(pos)
-            t = 100*i/(len(route)-1)
-            styles.append(f'@keyframes eat{i}{{0%,{t-.3:.3f}%{{fill:{color}}}{t:.3f}%,97%{{fill:#103d26}}100%{{fill:{color}}}}}.c{i}{{animation:eat{i} {duration:.3f}s linear infinite backwards}}')
-            cls = f'class="c{i}"'
-        snake.append(f'<rect {cls} x="{a-6:.2f}" y="{b-6}" width="12" height="12" rx="3" fill="{color}"/>')
-snake.append('<style>@media (prefers-reduced-motion:no-preference){'+"".join(styles)+'}</style>')
-for i in range(8,-1,-1):
-    a,b = point(13-i,3)
-    size = 16-i*.85
-    color = '#b4ffcb' if not i else '#24ff64'
-    snake.append(f'<g class="body" transform="translate({a} {b})" style="animation-delay:{i*duration/(len(route)-1):.4f}s"><rect x="{-size/2}" y="{-size/2}" width="{size}" height="{size}" rx="4" fill="{color}" opacity="{1-i*.06}"/>')
-    if not i:
-        snake.append('<g fill="#000a05"><circle cx="3" cy="-3" r="1.6"/><circle cx="3" cy="3" r="1.6"/></g>')
-    snake.append('</g>')
-Path("snake.svg").write_text("\n".join(snake+["</svg>",""]))
-
 from datetime import date, timedelta
 
 def streaks(days, today):
@@ -178,15 +61,6 @@ def streaks(days, today):
             best, best_end = run, day
     current = run if last and last >= today - timedelta(days=1) else 0
     return current, last, best, best_end
-
-def span(length, end):
-    if not length:
-        return "No active streak"
-    start = end - timedelta(days=length-1)
-    finish = end.strftime("%b %d, %Y")
-    if length == 1:
-        return finish
-    return start.strftime("%b %d" if start.year == end.year else "%b %d, %Y") + " – " + finish
 
 today = max(date.fromisoformat(d["date"]) for w in weeks for d in w["contributionDays"])
 history_counts = {}
@@ -209,48 +83,16 @@ for year in collection["contributionYears"]:
 
 lifetime = sum(history_counts.values())
 current, last, best, best_end = streaks(history_counts,today)
-panel = matrix_card("GitHub contribution streaks",210)
-panel.append("""<g font-family="Menlo,Consolas,monospace" text-anchor="middle" fill="#d1ffde">
-<path d="M450 30V180" stroke="#176b3b"/>
-<g transform="translate(450 105)">
-<circle r="34" fill="#002818" stroke="#21aa5c" stroke-width="2"/>
-<path fill="#1ef974" d="M0-23C4-10 19-7 16 7A17 17 0 0 1-16 7Q-19 0-10-11L-9-2Q0-10 0-23Z"/>
-<path fill="#d5ffe5" d="M0-5Q13 9 5 16Q0 20-6 16Q-12 10 0-5Z"/>
-</g>""")
-for x,label,number,end,ink in [(225,"Current streak",current,last,"#39ff82"),
-                               (675,"Longest streak",best,best_end,"#b4ffcb")]:
-    unit = "day" if number==1 else "days"
-    panel.append(f'<text x="{x}" y="49" font-size="25">{label}</text>')
-    panel.append(f'<text x="{x}" y="119" font-size="54" font-weight="bold" fill="{ink}">{number} {unit}</text>')
-    panel.append(f'<text x="{x}" y="168" font-size="20" fill="#a1d8b7">{span(number,end)}</text>')
-Path("streak.svg").write_text("\n".join(panel+["</g></svg>",""]))
-
 # Profile trophies reflect public milestones, separate from GitHub's own badges.
 joined = date.fromisoformat(user["createdAt"][:10])
 years = today.year - joined.year - ((today.month,today.day)<(joined.month,joined.day))
-awards = [
-    ("Tenure", years, "year", "#b4ffcb"),
-    ("Contributor", lifetime, "contribution", "#39ff82"),
-    ("Languages", len(totals), "language", "#19cfa0"),
-    ("Builder", user["originals"]["totalCount"], "public repo", "#95ffae"),
-]
-cups = matrix_card("Custom trophies for GitHub milestones",214)
-cups.append('<g font-family="Menlo,Consolas,monospace" text-anchor="middle">')
-for i,(label,n,unit,color) in enumerate(awards):
-    x = 112.5+225*i
-    if i:
-        cups.append(f'<path d="M{x-112.5} 32v150" stroke="#176b3b"/>')
-    cups.append(f'''<g transform="translate({x} 28)" fill="{color}">
-    <path d="M-24 9H-39Q-39 37-13 37M24 9H39Q39 37 13 37" stroke="{color}" stroke-width="5" fill="none"/>
-    <path d="M-26 2H26Q25 44 5 49V59L18 65V69H-18V65L-5 59V49Q-25 44-26 2"/>
-    <path d="M0 2H26Q25 44 5 49H0" fill="#000a05" opacity=".14"/>
-    <rect x="-29" y="0" width="58" height="5" rx="2"/>
-    <rect x="-22" y="73" width="44" height="5" rx="2"/>
-    <path d="M0 11L4 19L13 20L6 27L8 36L0 31L-8 36L-6 27L-13 20L-4 19Z" fill="#00331c"/>
-    </g>
-    <text x="{x}" y="148" font-size="24" font-weight="bold" fill="{color}">{label}</text>
-    <text x="{x}" y="181" font-size="17" fill="#d1ffde">{n:,} {unit}{"" if n==1 else "s"}</text>''')
-Path("trophies.svg").write_text("\n".join(cups+["</g></svg>",""]))
+trophies([("Tenure", years, "year"),
+          ("Contributor", lifetime, "contribution"),
+          ("Languages", len(totals), "language"),
+          ("Builder", user["originals"]["totalCount"], "public repo")])
+statistics(metrics, counts)
+languages(totals)
+arcade(weeks, current, best)
 
 # Daily counts use the same calendar as the annual activity strip.
 daily = {date.fromisoformat(d["date"]):d["contributionCount"]
