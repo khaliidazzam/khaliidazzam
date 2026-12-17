@@ -7,6 +7,12 @@ from html import escape
 from pathlib import Path
 from collections import defaultdict
 
+start,end="<!-- recent:start -->","<!-- recent:end -->"
+path=Path("README.md")
+readme=path.read_text()
+if start not in readme and end not in readme:
+    raise SystemExit(0)
+
 login = "khaliidazzam"
 def api(path):
     return json.loads(subprocess.check_output(["gh", "api", path]))
@@ -81,9 +87,7 @@ for event in api(f"users/{login}/events/public?per_page=100"):
             label="pull request" if pr else "issue"
             add(stamp,f"{payload['action'].capitalize()} {label} {name} #{number}",f"{name}/{'pull' if pr else 'issues'}/{number}")
 
-start,end="<!-- recent:start -->","<!-- recent:end -->"
-path=Path("README.md")
-before,rest=path.read_text().split(start)
+before,rest=readme.split(start)
 _,after=rest.split(end)
 lines=[line for _,line in sorted(items,reverse=True)[:5]]
 path.write_text(before+start+"\n"+("\n".join(lines) or "No recent public activity.")+"\n"+end+after)

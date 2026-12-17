@@ -38,10 +38,6 @@
   <a href="https://dribbble.com/"><img src="./dribbble.svg" alt="Dribbble"></a>
 </p>
 
-<p align="center">
-  <img src="./coding.gif" alt="CSS being typed as a golden sun rises over a mountain lake in the preview" width="100%">
-</p>
-
 <h2 align="center">🧰 Tech stack</h2>
 
 <p align="center">
@@ -61,23 +57,6 @@
 <p align="center">
   <strong><a href="https://khaliidazzam.github.io/CRUD/">Try the live demo ↗</a></strong> &nbsp; · &nbsp; <a href="https://github.com/khaliidazzam/CRUD">View the code</a>
 </p>
-
-<h2 align="center">📌 Pinned repositories</h2>
-
-<p align="center">
-  <a href="https://github.com/khaliidazzam/CRUD"><img width="49%" src="./pin-crud.svg" alt="CRUD · Product Manager"></a>
-  <a href="https://github.com/khaliidazzam/khaliidazzam"><img width="49%" src="./pin-profile.svg" alt="Khalid’s profile and GitHub Actions"></a>
-</p>
-
-<h2 align="center">🕒 Recent GitHub activity</h2>
-
-<!-- recent:start -->
-- Dec 16, 2026 · [khaliidazzam · Add pinned repository cards and recent public GitHub activity (+15 more)](https://github.com/khaliidazzam/khaliidazzam/commit/c09b6917996f3654e171a709e4e3371d56f04889)
-- Nov 18, 2026 · [CRUD · Add automatic GitHub Pages deployment (+6 more)](https://github.com/khaliidazzam/CRUD/commit/633886a21b2cd88dd959271ebb776ed373a1ac2f)
-- Nov 18, 2026 · [Made khaliidazzam/CRUD public](https://github.com/khaliidazzam/CRUD)
-- Nov 17, 2026 · [Starred samuelgursky/davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp)
-- Nov 17, 2026 · [Starred DareDev256/fcp-mcp-server](https://github.com/DareDev256/fcp-mcp-server)
-<!-- recent:end -->
 
 <h2 align="center">🏆 GitHub trophies</h2>
 
@@ -99,32 +78,8 @@
   <img src="./languages.svg" alt="Most used languages by code size across my public repositories, excluding forks" width="100%">
 </p>
 
-<h2 align="center">📈 Contribution activity</h2>
-
-<p align="center">
-  <img src="./activity.svg" alt="Daily GitHub contributions over the last 31 days" width="100%">
-</p>
-
-<p align="center">
-  <img src="./calendar-3d.svg" alt="3D contribution calendar for the past year. Taller blocks represent more contributions." width="100%">
-</p>
-
 <h2 align="center">🐍 Contribution snake</h2>
 
 <p align="center">
   <img src="./snake.svg" alt="A snake collecting contributions from my GitHub calendar over the past year" width="100%">
-</p>
-
-<h2 align="center">💬 Daily quote &amp; programming joke</h2>
-
-<p align="center">
-  <img src="./quote.svg" alt="Daily developer quote with author and source" width="100%">
-</p>
-
-<p align="center">
-  <img src="./joke.svg" alt="Programming joke of the day" width="100%">
-</p>
-
-<p align="center">
-  <img src="./footer.svg" alt="Thanks for stopping by!" width="100%">
 </p>
