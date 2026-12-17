@@ -24,7 +24,10 @@ I built a browser app for adding products, editing prices, and searching by name
 
 ## 🧰 Tech Stack
 
-<img src="https://skillicons.dev/icons?i=html,css,js,git,github&amp;theme=dark" alt="HTML5, CSS3, JavaScript, Git and GitHub" width="186">
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,git,github,py,cpp&amp;theme=dark" alt="HTML5, CSS3, JavaScript, Git, GitHub, Python, C++" width="263">
+  <img src="https://skillicons.dev/icons?i=swift,ts,dart,flutter,nextjs,nodejs,postgres&amp;theme=dark" alt="Swift, TypeScript, Dart, Flutter, Next.js, Node.js, PostgreSQL" width="263">
+</p>
 
 ### GitHub stats
 
