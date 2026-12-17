@@ -50,13 +50,10 @@ I built a browser app for adding products, editing prices, and searching by name
 
 ## 💬 Reach Out
 
-<p align="center">
+<p align="left">
   <a href="https://www.khalidazzam.com/"><img src="./website.svg?v=round1" height="24" alt="Website"></a>
   <a href="https://linktr.ee/khaliidazzam"><img src="./linktree.svg?v=round1" height="24" alt="Linktree"></a>
   <a href="https://www.linkedin.com/in/khaliidazzam/"><img src="./linkedin.svg?v=round1" height="24" alt="LinkedIn"></a>
-</p>
-
-<p align="center">
   <a href="mailto:khalidazzam015@gmail.com"><img src="./email.svg?v=round1" height="24" alt="Email"></a>
   <a href="https://t.me/khaliidazzam"><img src="./telegram.svg?v=round1" height="24" alt="Telegram"></a>
   <a href="https://wa.me/khaliidazzam"><img src="./whatsapp.svg?v=round1" height="24" alt="WhatsApp"></a>
