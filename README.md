@@ -6,10 +6,6 @@
 
 **Software Engineer · Creative Director**
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=khaliidazzam&amp;label=Profile+views&amp;color=237e78&amp;style=flat" alt="Profile views">
-</p>
-
 ## 🚀 About Me
 
 I build web interfaces with **HTML, CSS, and vanilla JavaScript**.
@@ -45,6 +41,10 @@ I built a browser app for adding products, editing prices, and searching by name
 
 <p align="center">
   <img src="./snake.svg?v=arcade1" alt="Arcade contribution snake with current and longest streaks" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=khaliidazzam&amp;label=Profile+views&amp;color=237e78&amp;style=flat" alt="Profile views">
 </p>
 
 ## 💬 Reach Out
