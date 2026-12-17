@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="155" height="36" viewBox="0 0 155 36">
-<title>WhatsApp</title><rect width="155" height="36" rx="8" fill="#087b4e"/>
+<title>WhatsApp</title><rect width="155" height="36" rx="18" fill="#087b4e"/>
 <path stroke="white" stroke-width="1.7" fill="none" d="M11 23A9.5 9.5 0 1 1 15 26.5L9 28Z"/><path fill="white" d="M14 13Q15 12 16.2 12.7L17.8 16 16.4 17.7Q17.6 20 20.4 21L22 19.2 25 20.7Q25.5 24 22 24Q16 23 13.5 16.8Q12.8 14.5 14 13Z"/>
 <text x="39" y="24" font-family="Arial,sans-serif" font-weight="bold" font-size="16" fill="white">WhatsApp</text>
 <path d="M131 23l10-10m-9 0h9v9" stroke="white" fill="none" stroke-width="1.7" stroke-linecap="round"/></svg>

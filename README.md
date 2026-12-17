@@ -2,59 +2,35 @@
   <img src="./intro.svg" alt="Hi, I'm Khalid Azzam · Software Engineer · Creative Director" width="100%">
 </p>
 
-<h1 align="center">👋 Hi, I’m Khalid Azzam</h1>
+# Hey there, I'm [Khalid Azzam](https://www.linkedin.com/in/khaliidazzam/) 👋
+
+**Software Engineer · Creative Director**
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=khaliidazzam&amp;label=Profile+views&amp;color=237e78&amp;style=flat" alt="Profile views">
 </p>
 
-<p align="center">
-  I build web interfaces with <strong>HTML, CSS, and vanilla JavaScript</strong>.
-</p>
+## 🚀 About Me
 
-<p align="center">
-  At <a href="https://www.linkedin.com/posts/kmmia92_innovegypt-creativagiza-innovation-activity-7168925497475682304-n8oF">InnovEgypt in Giza</a>, my team and I developed a startup idea that experts from ITIDA and TIEC reviewed.
-</p>
+I build web interfaces with **HTML, CSS, and vanilla JavaScript**.
 
-<p align="center">
-  <a href="https://www.khalidazzam.com/"><img src="./website.svg" alt="Website"></a>
-  <a href="https://linktr.ee/khaliidazzam"><img src="./linktree.svg" alt="Linktree"></a>
-  <a href="https://www.linkedin.com/in/khaliidazzam/"><img src="./linkedin.svg" alt="LinkedIn"></a>
-</p>
+At <a href="https://www.linkedin.com/posts/kmmia92_innovegypt-creativagiza-innovation-activity-7168925497475682304-n8oF">InnovEgypt in Giza</a>, my team and I developed a startup idea that experts from ITIDA and TIEC reviewed.
 
-<p align="center">
-  <a href="mailto:khalidazzam015@gmail.com"><img src="./email.svg" alt="Email"></a>
-  <a href="https://t.me/khaliidazzam"><img src="./telegram.svg" alt="Telegram"></a>
-  <a href="https://wa.me/khaliidazzam"><img src="./whatsapp.svg" alt="WhatsApp"></a>
-</p>
+### Featured project · Product Manager
 
-<h2 align="center">🧰 Tech stack</h2>
+I built a browser app for adding products, editing prices, and searching by name as you type. It saves your list locally between visits.
 
-<p align="center">
-  <a href="https://github.com/khaliidazzam/CRUD"><img src="https://skillicons.dev/icons?i=html,css,js,git,github&amp;theme=dark" alt="HTML5, CSS3, JavaScript, Git and GitHub" width="273"></a>
-</p>
+[Try the live demo ↗](https://khaliidazzam.github.io/CRUD/) · [View the code](https://github.com/khaliidazzam/CRUD)
 
-<h2 align="center">🛍️ Featured project · Product Manager</h2>
+## 🧰 Tech Stack
 
-<p align="center">
-  Add products, edit prices, and search by name as you type.<br>Your list stays in your browser between visits.
-</p>
+<img src="https://skillicons.dev/icons?i=html,css,js,git,github&amp;theme=dark" alt="HTML5, CSS3, JavaScript, Git and GitHub" width="186">
 
-<p align="center">
-  I built the team section so visitors can see who worked on the project and what each person did.
-</p>
-
-<p align="center">
-  <strong><a href="https://khaliidazzam.github.io/CRUD/">Try the live demo ↗</a></strong> &nbsp; · &nbsp; <a href="https://github.com/khaliidazzam/CRUD">View the code</a>
-</p>
-
-<h2 align="center">🏆 GitHub trophies</h2>
+### GitHub stats
 
 <p align="center">
   <img src="./trophies.svg?v=matrix1" alt="Custom milestone trophies for years on GitHub, contributions, languages and original public repositories" width="100%">
 </p>
-
-<h2 align="center">📊 GitHub stats</h2>
 
 <p align="center">
   <a href="https://github.com/khaliidazzam#year-list-container"><img src="./stats.svg?v=matrix1" alt="Contributions and commits over the past year, current public repository count, and weekly activity" width="100%"></a>
@@ -68,8 +44,20 @@
   <img src="./languages.svg?v=matrix1" alt="Most used languages by code size across my public repositories, excluding forks" width="100%">
 </p>
 
-<h2 align="center">🐍 Contribution snake</h2>
-
 <p align="center">
   <img src="./snake.svg?v=matrix1" alt="A snake collecting contributions from my GitHub calendar over the past year" width="100%">
+</p>
+
+## 💬 Reach Out
+
+<p align="center">
+  <a href="https://www.khalidazzam.com/"><img src="./website.svg?v=round1" height="25" alt="Website"></a>
+  <a href="https://linktr.ee/khaliidazzam"><img src="./linktree.svg?v=round1" height="25" alt="Linktree"></a>
+  <a href="https://www.linkedin.com/in/khaliidazzam/"><img src="./linkedin.svg?v=round1" height="25" alt="LinkedIn"></a>
+</p>
+
+<p align="center">
+  <a href="mailto:khalidazzam015@gmail.com"><img src="./email.svg?v=round1" height="25" alt="Email"></a>
+  <a href="https://t.me/khaliidazzam"><img src="./telegram.svg?v=round1" height="25" alt="Telegram"></a>
+  <a href="https://wa.me/khaliidazzam"><img src="./whatsapp.svg?v=round1" height="25" alt="WhatsApp"></a>
 </p>
