@@ -2,10 +2,6 @@
   <img src="./intro-creator.svg" alt="Hi, I'm Khalid Azzam · Software Engineer · Creative Director · Digital Creator" width="100%">
 </p>
 
-# Hey there, I'm [Khalid Azzam](https://www.linkedin.com/in/khaliidazzam/) 👋
-
-**Software Engineer · Creative Director**
-
 ## 🚀 About Me
 
 I build web interfaces with **HTML, CSS, and vanilla JavaScript**.
