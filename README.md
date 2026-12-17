@@ -25,7 +25,7 @@ I built a browser app for adding products, editing prices, and searching by name
   <img src="https://skillicons.dev/icons?i=js,ts,nextjs,nodejs,postgres,git,github&amp;theme=dark" alt="JavaScript, TypeScript, Next.js, Node.js, PostgreSQL, Git, GitHub" width="263">
 </p>
 
-### GitHub stats
+## 📊 GitHub Stats
 
 <p align="center">
   <img src="./trophies.svg?v=arcade1" alt="Custom milestone trophies for years on GitHub, contributions, languages and original public repositories" width="100%">
