@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="166" viewBox="0 0 900 166">
-<title>Programming joke — I built a website for a bakery. They rejected all the cookies.</title>
+<title>Programming joke — I wrote a joke about asynchronous JavaScript. The punchline is still pending.</title>
 <defs><linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#101828"/><stop offset="1" stop-color="#20345a"/></linearGradient></defs>
 <rect width="900" height="166" rx="18" fill="url(#bg)"/>
 <g font-family="Arial,sans-serif">
 <g transform="translate(34 25)" fill="#ffd190"><path d="M1 3L11 12L1 21M15 21H28" stroke="#ffd190" stroke-width="4" stroke-linecap="round" fill="none"/></g>
 <text x="76" y="45" fill="#ffd190" font-size="18" letter-spacing="2" font-weight="bold">PROGRAMMING JOKE</text>
 <path d="M340 39H865" stroke="#405574"/>
-<text x="34" y="92" fill="#f2f6ff" font-size="29" font-weight="bold">I built a website for a bakery.</text>
-<text x="34" y="133" fill="#ffd190" font-size="23">They rejected all the cookies.</text>
+<text x="34" y="92" fill="#f2f6ff" font-size="29" font-weight="bold">I wrote a joke about asynchronous JavaScript.</text>
+<text x="34" y="133" fill="#ffd190" font-size="23">The punchline is still pending.</text>
 </g></svg>
